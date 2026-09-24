@@ -6,7 +6,7 @@ Every new screen must be added on your Featherframe page before it shows plates.
 2. On your Featherframe page, in the **Frames** section, click **⋯**, then **Pair a frame**.
 3. Enter the code.
 
-## On your BirdNET computer
+## On your BirdNET device
 
 1. The frame shows **Add this frame on the Featherframe page**.
 2. On your Featherframe page, the frame is at the top of the **Frames** section.
