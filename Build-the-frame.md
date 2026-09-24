@@ -1,13 +1,14 @@
 ## Parts
 
-- **[Seeed XIAO ePaper DIY Kit EE03](https://www.seeedstudio.com/)**: a 10.3" grayscale screen (1404 × 1872, 16 shades of gray).
-- Or the **EE02 kit**: a 13.3" color screen (1200 × 1600, six ink colors). It takes about 30 seconds to change the picture.
-- **[A frame](https://amzn.to/3V1nJFo)**.
-- **A USB-C power supply.** To run the frame without a cable, see [Battery](Battery).
-
-Featherframe replaces the firmware that comes with the kit.
+- A compatible e-ink panel
+   - **[Seeed XIAO ePaper DIY Kit EE03](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-EE03-for-10-3-Monochrome-ePaper-Display.html?sensecap_affiliate=aVzGKGh)**: a 10.3" grayscale screen with very fast refresh times.
+   - **[Seeed XIAO ePaper DIY Kit EE02](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-EE02-for-13-3-Spectratm-6-E-Ink.html?sensecap_affiliate=aVzGKGh)**: a 13.3" Spectra 6 screen. Beautiful, but takes about 25 seconds to refresh.
+- **[A photo frame](https://amzn.to/3V1nJFo)**: I really like this one from Homeforia.
+- **A USB-C power supply** to power the frame. You can also power it from a [battery](Battery).
 
 ## Assemble
+
+[[TODO: Add link to youtube build video]]
 
 1. Attach the XIAO board to the driver board.
 2. Connect the screen's ribbon cable to the driver board, and close the latch.
@@ -15,10 +16,15 @@ Featherframe replaces the firmware that comes with the kit.
 
 ## Buttons
 
+The XIAO boards come with four buttons, shown in order below:
+
 | Button | Press | Hold |
 |---|---|---|
+| **USB-C**| Power input and [USB firmware flashing](Flash-the-frame) | |
 | **KEY0** | Check for a new plate | |
 | **KEY1** | Show today's collage | |
 | **KEY2** | Show the frame's status | 3 seconds: change Wi-Fi. While turning on: erase all settings, including Wi-Fi |
+| **KEY3** | Reset the frame | |
+| **Switch** | Power on/off when on battery power only | |
 
 Next: [Flash the frame](Flash-the-frame).
