@@ -2,7 +2,7 @@ You install the firmware once over USB. After that, updates install over Wi-Fi.
 
 Frames purchased from [Wells Workshop](https://shop.wells.ee) come pre-flashed and ready to connect to Wi-Fi.
 
-## 1. Install the firmware
+## Install the firmware
 
 1. Connect the frame to your computer with a USB-C cable.
 2. Open your Featherframe page in Chrome or Edge.
@@ -15,14 +15,14 @@ On hosted, if the frame already has the latest firmware and Wi-Fi, step 4 adds i
 
 Next: [Add the frame](Add-a-frame).
 
-## 2. Update the firmware
+## Update the firmware
 
 - **One frame:** click the frame in the **Frames** list, then click **Update**.
 - **Every frame, automatically:** go to **General settings** and turn on automatic updates.
 
 Automatic updates don't remove saved settings unless you choose **Erase device**, it's recommended to keep that setting unchecked unless you want to reset the frame to factory defaults.
 
-## 3. Change Wi-Fi
+## Change Wi-Fi
 
 1. Hold **KEY2** for 3 seconds. The frame creates a Wi-Fi network named **Featherframe-Setup**.
 2. Connect your phone to **Featherframe-Setup**.
