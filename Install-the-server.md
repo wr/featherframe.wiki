@@ -1,49 +1,46 @@
-The server gets detections from your detector, draws the plates, and sends them to your frames. It also serves the Featherframe page, where you change settings.
+The server gets detections from your BirdNET device (or other source), builds the images, and sends them to your frame. It also serves the Featherframe web dashboard, where you can change settings.
 
 You can use the hosted server, or install it on the computer that runs BirdNET.
 
 ## Hosted
+If you don't own a BirdNET device and/or don't want to host the Featherframe webapp locally, you can use our cloud-hosted option.
 
-1. Join the waitlist at [featherframe.app](https://featherframe.app). You'll get an invitation by email.
-2. Sign in, and choose your detection source:
+1. Sign up at [featherframe.app](https://featherframe.app).
+2. Choose your detection source:
    - **BirdWeather** (default): enter your station URL or ID.
-   - **BirdNET-Go**: enter its URL. It must be reachable from the internet.
-   - **BirdNET-Pi**: set BirdNET-Pi's notifications to send to the address the page shows.
+   - **BirdNET-Go**: [[STUB: link to instructions for setting up birdnet-go webhook]]
+   - **BirdNET-Pi**: [[STUB: link to instructions for setting up birdnet-pi apprise]]
 3. [Flash](Flash-the-frame) and [add](Add-a-frame) your frame.
 
-## On your BirdNET computer
+## On your BirdNET device
+You can install the Featherframe webapp alongside [BirdNET-Pi](https://github.com/Nachtzuster/BirdNET-Pi) or [BirdNET-Go](https://github.com/tphakala/birdnet-go) on a Raspberry Pi or home server.
 
-### BirdNET-Pi
+### BirdNET-Pi or BirdNET-Go
+
+SSH into your BirdNET device, then run these three commands:
 
 ```bash
 git clone https://github.com/wr/featherframe ~/featherframe
 cd ~/featherframe/server
 ./install.sh
 ```
+[[STUB: let's unjankify this, and instruct users to set up Apprise(pi) and Webhook(go) notifications instead. we'll need to update the webadmin software too]] 
 
-### BirdNET-Go
+BirdNET-Go and Featherframe both use port 8080 by default, so `--port 8081` moves Featherframe to 8081. [[STUB: let's just have featherframe NOT use 8080 by default. 8181 or something]]
 
-```bash
-git clone https://github.com/wr/featherframe ~/featherframe
-cd ~/featherframe/server
-./install.sh --source birdnet-go --url http://localhost:8080 --port 8081
-```
-
-BirdNET-Go and Featherframe both use port 8080 by default, so `--port 8081` moves Featherframe to 8081.
-
-You can also install Featherframe on a different computer on your network, like a NAS. Replace `localhost` with the address of the computer that runs BirdNET-Go.
+You can also install Featherframe on a different computer on your network, like a NAS. [[STUB: we should offer docker-compose]]
 
 ### When it finishes
 
-The installer prints the address of your Featherframe page, for example `http://birdnet.local:8080/`. Open it and check the detection source. It shows the time of the last detection. If it can't connect, see [Troubleshooting](Troubleshooting#detection-sources).
+The installer prints the address of your Featherframe page, for example `http://birdnet.local:8181/`. Open it and check the detection source. It shows the time of the last detection. If it can't connect, see [Troubleshooting](Troubleshooting#detection-sources).
 
 ### What the installer does
 
 - Installs Featherframe and its Python packages.
-- Downloads the Audubon plates Featherframe uses (about 2.9 GB).
+- Downloads the Audubon plates Featherframe uses (about 2.9 GB). [[STUB: verify this is still correct filesize]]
 - Starts Featherframe now and each time the computer starts, at low priority so BirdNET runs first.
 
-### Installer options
+### Installer options [[STUB: check if any of this is still right, or necessary.]]
 
 | Option | What it does |
 |---|---|
