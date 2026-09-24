@@ -1,15 +1,15 @@
-Tablets, TRMNLs, and e-readers can show plates or the collage. Each one appears in the **Frames** list, and you must [add it](Add-a-frame) before it shows a plate.
+Tablets, TRMNLs, and e-readers can show individual detections or the collage. Each one appears in the **Frames** list, and you must [add it](Add-a-frame) before it shows anything.
 
-In the examples below, replace `<your-server>` with your Featherframe page's address, for example `birdnet.local:8080`.
+In the examples below, replace `<your-server>` with your Featherframe webapp's address, for example `birdnet.local:8181`.
 
 ## iPad or Android tablet
 
-Open `http://<your-server>/view` in the browser. It shows the plate in color, full screen, and changes when the frame changes.
+Open `http://<your-server>/view` in the browser. It shows the picture in color, full screen, and changes when the frame changes.
 
 **iPad:**
-1. Tap **Share**, then **Add to Home Screen**. The page then opens without the browser's toolbars.
+1. Tap **Share**, then **Add to Home Screen**. It then opens without the browser's toolbars.
 2. Go to **Settings → Display & Brightness → Auto-Lock**, and choose **Never**.
-3. Optional: turn on **Guided Access** to keep the iPad on this page.
+3. Optional: turn on **Guided Access** to keep the iPad on Featherframe.
 
 **Android:** Use [Fully Kiosk Browser](https://www.fully-kiosk.com) to keep the screen on.
 
@@ -17,12 +17,12 @@ Open `http://<your-server>/view` in the browser. It shows the plate in color, fu
 
 ## TRMNL
 
-The 10.3" TRMNL X has the same screen as the EE03 kit, so the plate looks the same. The 7.5" TRMNL OG shows only 4 shades of gray.
+The 10.3" TRMNL X has the same screen as the EE03 kit, so the picture looks the same. The 7.5" TRMNL OG shows only 4 shades of gray.
 
 1. Hold the button on the back for 5 seconds to open Wi-Fi setup.
 2. In the advanced options, set the server to `http://<your-server>`. Don't add a `/` at the end.
 
-A TRMNL checks for a new plate every 15 minutes, and every hour during quiet hours.
+A TRMNL checks for a new picture every 15 minutes, and every hour during quiet hours.
 
 ## Kobo, Kindle, and KOReader
 
@@ -33,11 +33,11 @@ A TRMNL checks for a new plate every 15 minutes, and every hour during quiet hou
 2. Set its API URL to `http://<your-server>/api`.
 3. Set its token to any text.
 
-These apps don't report the screen size. Set it under **Screen size** on the device's settings in the **Frames** list. Until then, the plate is 1072 × 1448 pixels.
+These apps don't report the screen size. Set it under **Screen size** on the device's settings in the **Frames** list. Until then, the picture is 1072 × 1448 pixels.
 
 ## Any other screen
 
-Any device that can show an image from a URL can show the plate:
+Any device that can show an image from a URL can show the picture:
 
 ```
 http://<your-server>/api/view.png?w=1072&h=1448&format=gray256
@@ -48,7 +48,7 @@ http://<your-server>/api/view.png?w=1072&h=1448&format=gray256
 | `w`, `h` | Width and height in pixels. |
 | `format` | `color`, `gray256`, `gray16`, `gray2`, or `mono`. |
 
-A landscape screen shows the plate rotated, so you can hang it in portrait.
+A landscape screen shows the picture rotated, so you can hang it in portrait.
 
 ## Command line
 

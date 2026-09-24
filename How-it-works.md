@@ -5,7 +5,7 @@
 
 The repository has two parts:
 
-- **`server/`**: a Python (FastAPI) service. It reads detections, chooses plates, draws a picture for each frame's screen, and serves the Featherframe page. All the logic is here.
+- **`server/`**: a Python (FastAPI) service. It reads detections, chooses illustrations, draws a picture for each frame's screen, and runs the Featherframe webapp. All the logic is here.
 - **`firmware/`**: an ESP32-S3 program. It downloads its picture from the server and shows it. It makes no decisions.
 
 ## Server
@@ -14,7 +14,7 @@ The repository has two parts:
 - It draws a new picture only when a detection qualifies. By default it does nothing, to keep screen changes few.
 - It draws pictures in the background. A web request only sends a picture that's already drawn.
 
-There are two pictures: **plates** and **collage**. Each is drawn once, then fitted, matted, dithered, and packed for each frame that shows it.
+There are two pictures: **individual detections** (one species at a time) and **collage**. Each is drawn once, then fitted, matted, dithered, and packed for each frame that shows it.
 
 ## Firmware
 

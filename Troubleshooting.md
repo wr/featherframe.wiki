@@ -1,6 +1,6 @@
 ## The frame
 
-### The frame doesn't show a new plate
+### The frame doesn't show a new picture
 
 This is often on purpose. Featherframe waits:
 
@@ -8,7 +8,7 @@ This is often on purpose. Featherframe waits:
 - For a second detection of a new species.
 - While the first species of the day is on the frame.
 
-To show a plate now, click **Test detection** on your Featherframe page.
+To show a new picture now, click **Test detection** in your Featherframe webapp.
 
 ### The frame doesn't check in
 
@@ -17,18 +17,18 @@ To show a plate now, click **Test detection** on your Featherframe page.
 3. If your network blocks this kind of announcement, enter the server's address in the frame:
    1. Hold **KEY2** for 3 seconds.
    2. Connect your phone to **Featherframe-Setup**.
-   3. Enter the server's address with `http://` and the port, for example `http://birdnet.local:8081`.
+   3. Enter the server's address with `http://` and the port, for example `http://birdnet.local:8181`.
 
-### The frame shows plates from a different server
+### The frame shows pictures from a different server
 
 If a frame can't reach its own server, it uses any other Featherframe server on your network, like a test copy on a laptop.
 
 1. Stop the other server. The frame returns to its own server.
 2. Start any test server with `FEATHERFRAME_NO_MDNS=1` so frames don't find it.
 
-### Plates are missing
+### Audubon's illustrations are missing
 
-Run the plate download again. It only downloads what's missing.
+Run the download again. It only downloads what's missing.
 
 ```bash
 ~/featherframe/server/.venv/bin/python ~/featherframe/server/scripts/fetch_plates.py
@@ -36,17 +36,25 @@ Run the plate download again. It only downloads what's missing.
 
 ## Detection sources
 
-To check your detection source, click **Test connection** on your Featherframe page. Featherframe only reads from your detector. It never changes it.
+To check your detection source, click **Test connection** in your Featherframe webapp. To set one up, see [Detection sources](Detection-sources).
+
+### BirdWeather
+
+**"Not reachable"**
+
+- Check the station ID. You can paste your station's URL from [app.birdweather.com/stations](https://app.birdweather.com/stations).
+- The device running Featherframe must be connected to the internet.
 
 ### BirdNET-Pi
 
-Featherframe reads BirdNET-Pi's database file.
+BirdNET-Pi sends each detection to Featherframe. The Featherframe webapp shows how many detections have arrived.
 
-**"Not found" or "Not reachable"**
+**"0 received"**
 
-- Check the file's location. The default is `~/BirdNET-Pi/scripts/birds.db`.
-- The file must be on the same computer as Featherframe. If BirdNET-Pi runs on another computer, use BirdNET-Go or BirdNET-Pi notifications instead.
-- Check that the file exists and Featherframe can read it: `ls -l ~/BirdNET-Pi/scripts/birds.db`
+- In BirdNET-Pi, go to **Tools → Settings → Notifications**. Check that the Apprise URL and notification body match the ones in your Featherframe webapp. Use the copy buttons.
+- If you set a shared secret, the URL must end with `/<secret>`.
+- Send a test notification from BirdNET-Pi, or wait for the next detection.
+- If you run Featherframe yourself, BirdNET-Pi must be able to reach it on your network.
 
 ### BirdNET-Go
 
@@ -54,33 +62,23 @@ Featherframe asks BirdNET-Go for new detections.
 
 **"Not reachable"**
 
-- Check the URL. Include `http://`, the address, and the port, with nothing after it. For example: `http://10.0.1.50:8080`.
-- From the Featherframe computer, run: `curl http://<birdnet-go-address>/api/v2/detections?numResults=1`
+- Check the URL. Include `http://`, BirdNET-Go's address, and its port, with nothing after it. For example: `http://10.0.1.50:8080`.
+- From the device running Featherframe, run: `curl http://<birdnet-go-address>/api/v2/detections?numResults=1`
 - Both must be on the same network, and no firewall can block the port.
 
 **"Connected, no detections yet"**
 
 - Wait for a detection, or lower the confidence threshold in BirdNET-Go.
 
-### BirdNET-Pi notifications (Apprise)
+### Local database
 
-BirdNET-Pi sends each detection to Featherframe. The test shows how many detections have arrived.
+Featherframe reads BirdNET-Pi's database file.
 
-**"0 received"**
+**"Not found" or "Not reachable"**
 
-- In BirdNET-Pi, go to **Tools → Settings → Notifications**. Check that the Apprise URL and JSON body match your Featherframe page. Use the copy buttons.
-- If you set a shared secret, the URL must end with `/<secret>`.
-- Send a test notification from BirdNET-Pi, or wait for the next detection.
-- Both must be on the same network.
-
-### BirdWeather
-
-Featherframe asks BirdWeather for your station's detections.
-
-**"Not reachable"**
-
-- Check the station ID. You can paste your station's URL from [app.birdweather.com/stations](https://app.birdweather.com/stations).
-- The Featherframe computer must be connected to the internet.
+- Check the file's location. The default is `~/BirdNET-Pi/scripts/birds.db`.
+- The file must be on the same device as Featherframe. If BirdNET-Pi runs on another device, use [BirdNET-Pi notifications](Detection-sources#birdnet-pi) instead.
+- Check that the file exists and Featherframe can read it: `ls -l ~/BirdNET-Pi/scripts/birds.db`
 
 ## Still not working?
 

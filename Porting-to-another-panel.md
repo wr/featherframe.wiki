@@ -13,7 +13,7 @@ On a ported screen, every change redraws the whole screen, as on the EE02 kit.
 Requirements:
 
 - The screen must support 16 shades of gray, or Spectra 6 colors with `-DFF_GENERIC_INKS`.
-- A screen that isn't 3:4 shows the same plate, centered, with extra paper around it.
+- A screen that isn't 3:4 shows the same picture, centered, with extra paper around it.
 
 To preview what the server will send, before you have the hardware:
 

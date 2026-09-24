@@ -20,7 +20,7 @@ The XIAO boards come with four buttons, shown in order below:
 |   |   |
 | --- | --- |
 | **USB-C**| Power input and [USB firmware flashing](Flash-the-frame) |
-| **KEY0** | Check for a new plate |
+| **KEY0** | Check for a new picture |
 | **KEY1** | Show today's collage |
 | **KEY2** | Show the frame's status<br>**Hold 3 seconds:** change Wi-Fi.<br>**Hold while turning on:** erase all settings, including Wi-Fi |
 | **KEY3** | Reset the frame |

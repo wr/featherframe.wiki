@@ -5,12 +5,13 @@
 - [Build the frame](Build-the-frame)
 - [Flash the frame](Flash-the-frame)
 - [Add a frame](Add-a-frame)
+- [Detection sources](Detection-sources)
 - [Other screens](Other-screens)
 
 **Use**
 - [Settings](Settings)
-- [Species and plates](Species-and-plates)
-- [AI plates](AI-plates)
+- [Species and illustrations](Species-and-illustrations)
+- [AI illustrations](AI-illustrations)
 - [Battery](Battery)
 - [Troubleshooting](Troubleshooting)
 
