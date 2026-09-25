@@ -1,5 +1,16 @@
 Featherframe shows the birds your BirdNET or BirdWeather station identifies as Audubon's illustrations on an e-paper frame.
 
+## Start here
+
+- [Quickstart](Quickstart): from nothing to a bird on your wall
+- [Why Featherframe](Why-Featherframe)
+- [About BirdNET](About-BirdNET): what hears the birds, and how
+
+## Hardware
+
+- [Frames](Hardware-frames): which screen to get
+- [BirdNET](Hardware-BirdNET): a listening station, bought or built
+
 ## Set up
 
 - [Install the server](Install-the-server): hosted, or on your BirdNET device
@@ -23,3 +34,7 @@ Featherframe shows the birds your BirdNET or BirdWeather station identifies as A
 - [How it works](How-it-works)
 - [Porting to another panel](Porting-to-another-panel)
 - [Development](Development): previews, tests, and `make` commands
+
+## More
+
+- [Sibling projects](Sibling-projects): other bird frames, BirdNET tools, and backyard bird projects

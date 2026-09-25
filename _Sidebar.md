@@ -1,5 +1,14 @@
 **[Home](Home)**
 
+**Start here**
+- [Quickstart](Quickstart)
+- [Why Featherframe](Why-Featherframe)
+- [About BirdNET](About-BirdNET)
+
+**Hardware**
+- [Frames](Hardware-frames)
+- [BirdNET](Hardware-BirdNET)
+
 **Set up**
 - [Install the server](Install-the-server)
 - [Build the frame](Build-the-frame)
@@ -20,3 +29,6 @@
 - [How it works](How-it-works)
 - [Porting to another panel](Porting-to-another-panel)
 - [Development](Development)
+
+**More**
+- [Sibling projects](Sibling-projects)
