@@ -34,11 +34,11 @@ These settings apply to every frame.
 - **Image generation**: optional. See [AI illustrations](AI-illustrations).
 - **Individual detections**:
   - **Region**: which book of illustrations to use first. Only Audubon's North America is available now.
-  - Whether to draw an AI illustration for species that have none.
+  - Whether to generate an AI illustration for species that have none.
 - **Collage**:
-  - How often it's redrawn during the day.
+  - How often it's rebuilt during the day.
   - The most species it shows. Leave blank for no limit.
-  - Whether to draw it with AI.
+  - Whether to generate it with AI.
   - **Quiet hours**: 22:00–06:00, or sunset to sunrise. During quiet hours, every frame shows the day's collage.
 - **Generated illustrations**: every AI illustration, with backup and restore.
 - **General settings**: your email, the webapp's password, and automatic firmware updates.

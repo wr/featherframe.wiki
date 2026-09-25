@@ -1,4 +1,4 @@
-The server gets detections from your BirdNET device or BirdWeather station, draws the pictures, and sends them to your frames. It also runs the Featherframe webapp, where you add frames and change settings.
+The server gets detections from your BirdNET device or BirdWeather station, renders the pictures, and sends them to your frames. It also runs the Featherframe webapp, where you add frames and change settings.
 
 You can use the hosted server, install it on your BirdNET device, or run it in Docker on a NAS or home server.
 

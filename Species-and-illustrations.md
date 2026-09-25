@@ -16,7 +16,7 @@ An illustration is added only after the name printed on it has been checked.
 
 ## Species with no illustration
 
-Some species aren't in any book, like the European Starling, the House Sparrow, bats, and cicadas. They're marked `plate: none`. They get a name card: their name set in type, and the date they were first recorded. With an OpenAI key, Featherframe can draw an [AI illustration](AI-illustrations) instead.
+Some species aren't in any book, like the European Starling, the House Sparrow, bats, and cicadas. They're marked `plate: none`. They get a name card: their name set in type, and the date they were first recorded. With an OpenAI key, Featherframe can generate an [AI illustration](AI-illustrations) instead.
 
 ## Download every illustration
 
