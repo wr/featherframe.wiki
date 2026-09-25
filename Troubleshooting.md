@@ -63,13 +63,13 @@ BirdNET-Go sends each detection to Featherframe. The Featherframe webapp shows h
 
 **"0 received"**
 
-- In BirdNET-Go, go to **Settings → Notifications → Channels**. Check that push notifications are on and that the webhook URL matches the one in your Featherframe webapp. Use the copy button.
+- In BirdNET-Go, go to **Settings → Notifications → Channels**. Check that **Enable Push Notifications** is ticked, the Featherframe provider is turned on, and its webhook URL matches the one in your Featherframe webapp. Use the copy button.
 - If you set a shared secret, the URL must end with `/<secret>`.
-- Click **Test** on the webhook provider. If the Featherframe webapp doesn't show **Test received**, BirdNET-Go can't reach Featherframe. If you run Featherframe yourself, both must be on the same network.
+- Click **Test Provider**, then reload the Featherframe webapp. If the Featherframe webapp doesn't show **Test received**, BirdNET-Go can't reach Featherframe. If you run Featherframe yourself, both must be on the same network.
 
 **Test received, but only new species arrive**
 
-- Check the rule under **Rules**: event **Detection Occurred**, action **Push notification**, cooldown **0**. With a cooldown, BirdNET-Go sends one detection per cooldown for all species together.
+- Check the rule on the **Rules** tab: event **Detection Occurred**, action **Push notification**, cooldown **0**. With a cooldown, BirdNET-Go sends one detection per cooldown for all species together.
 
 ### Local database
 

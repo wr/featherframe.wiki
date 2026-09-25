@@ -40,20 +40,29 @@ BirdNET-Go sends each detection to Featherframe through a webhook.
 > You need a BirdNET-Go release from October 2025 or later. If **Rules** asks you to update your database, update it first from BirdNET-Go's **System** page.
 
 1. In the Featherframe webapp, set **Source** to **BirdNET-Go**, then click **Save settings**. It shows a webhook URL with a copy button.
-2. In BirdNET-Go, go to **Settings → Notifications → Channels**. Turn on push notifications.
-3. Click **Add Provider**, choose **Webhook**, and paste the webhook URL. Leave the method as **POST**. Click **Save Provider**.
-4. Go to **Rules** and click **New Rule**:
+2. In BirdNET-Go, go to **Settings → Notifications → Channels** and tick **Enable Push Notifications**.
+3. Click **Add Provider** and fill it in:
+   - **Service:** Webhook
+   - **Webhook URL:** the URL from the Featherframe webapp
+   - **HTTP Method:** POST
+   - **Authentication:** None
+   - **Provider Name:** Featherframe
+   - **Notification Types:** Bird detections only
+
+   Click **Save Provider**.
+4. Open the **Rules** tab and click **New Rule**:
+   - **Name:** Featherframe
    - **Object Type:** Detection
    - **Event:** Detection Occurred
-   - **Actions:** Push notification
-   - **Cooldown:** 0
+   - **Actions:** Push notification. Turn off **In-app notification**, or every detection also lands in BirdNET-Go's notification bell.
+   - **Cooldown (seconds):** 0
 
-   Save the rule.
+   Click **Create**.
 
 > [!IMPORTANT]
 > Without this rule, BirdNET-Go sends only species it has never heard before.
 
-The Featherframe webapp shows how many detections have arrived. To check the connection, click **Test** on the webhook provider in BirdNET-Go. The Featherframe webapp then shows **Test received**.
+To check the connection, click **Test Provider** on the **Channels** tab. Reload the Featherframe webapp: it shows **Test received**, and then how many detections have arrived.
 
 
 **Shared secret (optional):** as with BirdNET-Pi, a shared secret is added to the end of the webhook URL. Copy the URL again after you set it.
