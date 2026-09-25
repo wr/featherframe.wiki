@@ -8,7 +8,7 @@ AI image generation is polarizing. I know. Here's why it's in Featherframe, and 
 
 **It's not slop.** A lot of work goes into getting each bird right and keeping it true to Audubon's style. The model is shown Audubon's own illustrations of similar birds, given a written description of the species, and asked for a composition in the way he laid out his plates. The prompt is long and deliberate. [How an AI illustration is made](#how-an-ai-illustration-is-made) has the details.
 
-**If you use it, it's your key and your bill.** Featherframe keeps costs low: one illustration per species, kept forever, and at most one collage a day. The estimates below are as honest as I can make them, but prices change and your use is your own. You use your API key at your own risk.
+**If you use it, it's your key and your bill.** Featherframe keeps costs low: it generates an illustration once per species and keeps it until you regenerate it, and it reuses a collage until the day's list of species changes. The estimates below are as honest as I can make them, but prices change and your use is your own. You use your API key at your own risk.
 
 ## AI features
 
