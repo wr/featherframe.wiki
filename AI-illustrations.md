@@ -8,7 +8,7 @@ AI image generation is polarizing. I know. Here's why it's in Featherframe, and 
 
 **It's not slop.** A lot of work goes into getting each bird right and keeping it true to Audubon's style. The model is shown Audubon's own illustrations of similar birds, given a written description of the species, and asked for a composition in the way he laid out his plates. The prompt is long and deliberate. [How an AI illustration is made](#how-an-ai-illustration-is-made) has the details.
 
-**If you use it, it's your key and your bill.** Featherframe keeps costs low: it generates an illustration once per species and keeps it until you regenerate it, and it reuses a collage until the day's list of species changes. The estimates below are as honest as I can make them, but prices change and your use is your own. You use your API key at your own risk.
+**If you use it, it's your key and your bill.** Featherframe keeps costs low: it generates an illustration once per species and keeps it until you regenerate it, and it generates a new collage only when the collage is due to be redrawn and the day's species have changed since the last one. The estimates below are as honest as I can make them, but prices change and your use is your own. You use your API key at your own risk.
 
 ## AI features
 
@@ -20,7 +20,7 @@ With an image API key, you can turn on two features in **Image generation**:
 ## When you pay
 
 - **AI illustration:** once per species. Featherframe keeps it forever. It generates a new one only when you click **Regenerate**.
-- **AI collage:** at most once a day. Featherframe reuses it all day. It generates a new one only when the day's list of species changes. A species heard again doesn't change the list.
+- **AI collage:** only when the collage is redrawn (once per collage interval, and overnight in quiet hours) and the day's species have changed since the last one, or when you ask for a new one. Otherwise Featherframe reuses the day's collage. A species heard again doesn't change the list; a new species, or one dropping out of the collage's species limit, does.
 - **Nothing** when the switches are off or there's no key. Turning a switch off keeps the illustrations you already have.
 - **If generation fails** (wrong key, timeout, outage), Featherframe waits 15 minutes before it tries again. Meanwhile, the species gets its name card, and the collage keeps its current picture.
 
