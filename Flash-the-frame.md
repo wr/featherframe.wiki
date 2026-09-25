@@ -20,7 +20,7 @@ Next: [Add the frame](Add-a-frame).
 ## Update the firmware
 
 - **One frame:** click the frame in the **Frames** list, then click **Update**.
-- **Every frame, automatically:** go to **General settings** and turn on automatic updates.
+- **Every frame, automatically:** go to **Settings** → **General** and turn on automatic updates.
 
 > [!CAUTION]
 > **Erase device** removes the frame's saved settings, including Wi-Fi. Leave it off unless you want to reset the frame to factory defaults.

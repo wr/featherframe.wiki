@@ -16,7 +16,7 @@ Featherframe checks your BirdWeather station for new detections.
 
 1. Set **Source** to **BirdWeather**.
 2. Paste your station's URL or ID from [app.birdweather.com](https://app.birdweather.com).
-3. Click **Test connection**, then **Save settings**.
+3. Click **Test connection**, then **Save**.
 
 ## BirdNET-Pi
 
@@ -26,7 +26,7 @@ BirdNET-Pi sends each detection to Featherframe as a notification.
 2. In BirdNET-Pi, go to **Tools → Settings → Notifications**.
 3. Paste the Apprise URL.
 4. Set the notification body to the body from the Featherframe webapp, exactly as shown.
-5. Save in BirdNET-Pi, then click **Save settings** in the Featherframe webapp.
+5. Save in BirdNET-Pi, then click **Save** in the Featherframe webapp.
 
 The Featherframe webapp shows how many detections have arrived. Send a test notification from BirdNET-Pi to check.
 
@@ -39,7 +39,7 @@ BirdNET-Go sends each detection to Featherframe through a webhook.
 > [!NOTE]
 > You need a BirdNET-Go release from October 2025 or later. If **Rules** asks you to update your database, update it first from BirdNET-Go's **System** page.
 
-1. In the Featherframe webapp, set **Source** to **BirdNET-Go**, then click **Save settings**. It shows a webhook URL with a copy button.
+1. In the Featherframe webapp, set **Source** to **BirdNET-Go**, then click **Save**. It shows a webhook URL with a copy button.
 2. In BirdNET-Go, go to **Settings → Notifications → Channels** and tick **Enable Push Notifications**.
 3. Click **Add Provider** and fill it in:
    - **Service:** Webhook
@@ -75,7 +75,7 @@ When Featherframe runs on the same device as BirdNET-Pi, it can read BirdNET-Pi'
 
 1. Set **Source** to **Local database**.
 2. Enter the database's location. The default is `~/BirdNET-Pi/scripts/birds.db`.
-3. Click **Test connection**, then **Save settings**.
+3. Click **Test connection**, then **Save**.
 
 ## Hide a species
 

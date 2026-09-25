@@ -1,7 +1,7 @@
 Your Featherframe webapp has two columns.
 
-- **Left:** a preview of each frame, the status of your detection source, and a history of detections.
-- **Right:** your settings.
+- **Left:** a preview of each frame, its tools, and a history of detections.
+- **Right:** your **Frames**, then your **Settings**.
 
 ## Frames
 
@@ -26,19 +26,20 @@ Click a frame to change its settings. Each frame shows only the settings it supp
 
 When a new screen asks to connect, it appears at the top of the list with **Add** and **Ignore**. Ignored screens move to the bottom of the list.
 
-## Household settings
+## Settings
 
-These settings apply to every frame.
+These settings apply to every frame. Each line shows what is set; click it to change it, then click **Save**. Switches save as soon as you flip them.
 
-- **Detection source**: BirdWeather, BirdNET-Pi, BirdNET-Go, or a local database. See [Detection sources](Detection-sources). To hide species, open **Blocked species** and enter one name per line. Set the confidence threshold in your detector, not here.
-- **Image generation**: optional. See [AI illustrations](AI-illustrations).
-- **Individual detections**:
+- **General**: your email, the webapp's password, and automatic firmware updates.
+- **Detection source**: BirdWeather, BirdNET-Pi, BirdNET-Go, or a local database. The dot is green when detections are arriving, amber when nothing has been heard for a while, and red when the source can't be reached or isn't set up yet. See [Detection sources](Detection-sources). To hide species, open **Blocked species** and enter one name per line. Set the confidence threshold in your detector, not here.
+- **Illustrations**:
   - **Region**: which book of illustrations to use first: Audubon's North America, or Gould's Europe, Australia or Asia. The other books fill in species the first one doesn't have.
   - Whether to generate an AI illustration for species that have none.
 - **Collage**:
   - How often it's rebuilt during the day.
   - The most species it shows. Leave blank for no limit.
+  - **Quiet hours**: sunset to sunrise, or times you choose, such as 10:00 PM → 6:00 AM. During quiet hours, every frame shows the day's collage.
   - Whether to generate it with AI.
-  - **Quiet hours**: 22:00–06:00, or sunset to sunrise. During quiet hours, every frame shows the day's collage.
+- **AI image generation**: optional. See [AI illustrations](AI-illustrations).
 - **Generated illustrations**: every AI illustration, with backup and restore.
-- **General settings**: your email, the webapp's password, and automatic firmware updates.
+- **Generated collages**: each day's collage from the last week, to download.

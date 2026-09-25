@@ -70,7 +70,7 @@ To restore them, click **Restore from a backup** on the new server. It doesn't r
 > [!WARNING]
 > The Featherframe webapp has no password by default. Use it only on your home network. Don't make it reachable from the internet.
 
-To add a password, go to **General settings** and turn on **Require a password**. You'll then sign in with your email and password. Frames don't need the password.
+To add a password, go to **Settings** → **General** and click **Set password**. You'll then sign in with your email and password. Frames don't need the password.
 
 If you forget the password, run this command, then restart Featherframe:
 
