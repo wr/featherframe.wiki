@@ -14,6 +14,7 @@ make test              # run the tests
 
 `make preview` runs the whole rendering process without hardware or detections. Run it after any change to how pictures are rendered, and check `test_output/`.
 
-Start any test server on your home network with `FEATHERFRAME_NO_MDNS=1`. Otherwise, a frame that can't reach its own server may connect to yours.
+> [!WARNING]
+> Start any test server on your home network with `FEATHERFRAME_NO_MDNS=1`. Otherwise, a frame that can't reach its own server may connect to yours.
 
 [`AGENTS.md`](https://github.com/wr/featherframe/blob/main/AGENTS.md) describes the architecture in detail.

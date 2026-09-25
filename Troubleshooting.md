@@ -8,7 +8,8 @@ This is often on purpose. Featherframe waits:
 - For a second detection of a new species.
 - While the first species of the day is on the frame.
 
-To show a picture now, open **Tools** under the preview in your Featherframe webapp, then click **Refresh**, or type a species under **Manual override** and click **Show**.
+> [!TIP]
+> To show a picture now, open **Tools** under the preview in your Featherframe webapp, then click **Refresh**, or type a species under **Manual override** and click **Show**.
 
 ### The frame doesn't check in
 

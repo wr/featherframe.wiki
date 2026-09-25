@@ -18,4 +18,7 @@ If you click **Ignore**, the frame moves to the bottom of the list. You can add 
 
 The frame shows its first picture the next time it checks in. To name it, choose what it shows, or rotate it, click it in the **Frames** list. See [Settings](Settings).
 
-To remove a frame, click it, then click **Remove**. If the frame is still on, it asks to be added again.
+To remove a frame, click it, then click **Remove**.
+
+> [!NOTE]
+> A removed frame that's still on asks to be added again. Turn it off first if you're retiring it.

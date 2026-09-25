@@ -28,7 +28,10 @@ Estimates for a 2000 mAh battery and about 20 new pictures a day. The screen use
 | 30 minutes | 11 weeks |
 | 60 minutes | 14 weeks |
 
-Quiet hours make the battery last longer. If **Power** is set to **USB** while the frame runs on the battery, the battery lasts 4–5 days.
+Quiet hours make the battery last longer.
+
+> [!WARNING]
+> If **Power** is set to **USB** while the frame runs on the battery, the battery lasts only 4–5 days.
 
 ## Low battery
 

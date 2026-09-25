@@ -33,7 +33,8 @@ A TRMNL checks for a new picture every 15 minutes, and every hour during quiet h
 2. Set its API URL to `http://<your-server>/api`.
 3. Set its token to any text.
 
-These apps don't report the screen size. Set it under **Screen size** on the device's settings in the **Frames** list. Until then, the picture is 1072 × 1448 pixels.
+> [!NOTE]
+> These apps don't report the screen size. Set it under **Screen size** on the device's settings in the **Frames** list. Until then, the picture is 1072 × 1448 pixels.
 
 ## Any other screen
 

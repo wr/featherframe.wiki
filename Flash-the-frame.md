@@ -1,6 +1,7 @@
 You install the firmware once over USB. After that, updates install over Wi-Fi.
 
-Frames purchased from [Wells Workshop](https://shop.wells.ee) come pre-flashed and ready to connect to Wi-Fi.
+> [!TIP]
+> Frames bought from [Wells Workshop](https://shop.wells.ee) come pre-flashed. Skip to [Change Wi-Fi](#change-wi-fi).
 
 ## Install the firmware
 
@@ -11,7 +12,8 @@ Frames purchased from [Wells Workshop](https://shop.wells.ee) come pre-flashed a
 5. Choose your kit, and click **Install**. To keep the frame's Wi-Fi settings, leave **Erase** off.
 6. Enter your Wi-Fi details.
 
-On hosted, if the frame already has the latest firmware and Wi-Fi, step 4 adds it to your account. You don't need to install anything.
+> [!NOTE]
+> On hosted, if the frame already has the latest firmware and Wi-Fi, step 4 adds it to your account. You don't need to install anything.
 
 Next: [Add the frame](Add-a-frame).
 
@@ -20,7 +22,8 @@ Next: [Add the frame](Add-a-frame).
 - **One frame:** click the frame in the **Frames** list, then click **Update**.
 - **Every frame, automatically:** go to **General settings** and turn on automatic updates.
 
-Automatic updates don't remove saved settings unless you choose **Erase device**, it's recommended to keep that setting unchecked unless you want to reset the frame to factory defaults.
+> [!CAUTION]
+> **Erase device** removes the frame's saved settings, including Wi-Fi. Leave it off unless you want to reset the frame to factory defaults.
 
 ## Change Wi-Fi
 
@@ -29,7 +32,8 @@ Automatic updates don't remove saved settings unless you choose **Erase device**
 3. Choose your Wi-Fi network and enter its password.
 4. Leave the server address blank. The frame finds your server on its own.
 
-Enter a server address only if your frame can't find the server. Include `http://` and the port, for example `http://birdnet.local:8181`.
+> [!TIP]
+> Enter a server address only if your frame can't find the server. Include `http://` and the port, for example `http://birdnet.local:8181`.
 
 ## Build it yourself
 

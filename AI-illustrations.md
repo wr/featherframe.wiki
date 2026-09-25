@@ -26,7 +26,8 @@ With an image API key, you can turn on two features in **Image generation**:
 
 ## Estimated cost
 
-Prices change. These are estimates from the providers' prices when this was written.
+> [!NOTE]
+> Prices change. These are estimates from the providers' prices when this was written.
 
 **OpenAI, per image:**
 

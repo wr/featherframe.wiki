@@ -26,7 +26,8 @@ You can install the Featherframe webapp alongside [BirdNET-Pi](https://github.co
 3. Go to **Detection source** and [connect your source](Detection-sources).
 4. [Flash](Flash-the-frame) and [add](Add-a-frame) your frame.
 
-Featherframe uses port 8181, so it doesn't clash with BirdNET-Go on 8080.
+> [!NOTE]
+> Featherframe uses port 8181, so it doesn't clash with BirdNET-Go on 8080.
 
 ### What the installer does
 
@@ -54,7 +55,10 @@ This keeps your settings, frames, AI illustrations, and port. It downloads only 
 
 ### Back up your AI illustrations
 
-AI illustrations are stored only on your BirdNET device, and each one cost money to make. Before you move or reinstall the server:
+> [!IMPORTANT]
+> AI illustrations are stored only on your BirdNET device, and each one cost money to make. Back them up before you move or reinstall the server.
+
+To back them up:
 
 1. In the Featherframe webapp, go to **Generated illustrations**.
 2. Click **Download a backup**.
@@ -63,7 +67,8 @@ To restore them, click **Restore from a backup** on the new server. It doesn't r
 
 ### Add a password
 
-The Featherframe webapp has no password by default. Use it only on your home network. Don't make it reachable from the internet.
+> [!WARNING]
+> The Featherframe webapp has no password by default. Use it only on your home network. Don't make it reachable from the internet.
 
 To add a password, go to **General settings** and turn on **Require a password**. You'll then sign in with your email and password. Frames don't need the password.
 

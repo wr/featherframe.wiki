@@ -1,4 +1,7 @@
-Featherframe shows the species your detector hears. Choose your detector in the Featherframe webapp under **Detection source**, then follow its steps below. Featherframe only reads your detections. It never changes your detector's settings or data.
+Featherframe shows the species your detector hears. Choose your detector in the Featherframe webapp under **Detection source**, then follow its steps below.
+
+> [!NOTE]
+> Featherframe only reads your detections. It never changes your detector's settings or data.
 
 | Source | Hosted | On your BirdNET device |
 |---|---|---|
@@ -33,6 +36,9 @@ The Featherframe webapp shows how many detections have arrived. Send a test noti
 
 BirdNET-Go sends each detection to Featherframe through a webhook.
 
+> [!NOTE]
+> You need a BirdNET-Go release from October 2025 or later. If **Rules** asks you to update your database, update it first from BirdNET-Go's **System** page.
+
 1. In the Featherframe webapp, set **Source** to **BirdNET-Go**, then click **Save settings**. It shows a webhook URL with a copy button.
 2. In BirdNET-Go, go to **Settings → Notifications → Channels**. Turn on push notifications.
 3. Click **Add Provider**, choose **Webhook**, and paste the webhook URL. Leave the method as **POST**. Click **Save Provider**.
@@ -42,11 +48,13 @@ BirdNET-Go sends each detection to Featherframe through a webhook.
    - **Actions:** Push notification
    - **Cooldown:** 0
 
-   Save the rule. Without it, BirdNET-Go sends only species it has never heard before.
+   Save the rule.
+
+> [!IMPORTANT]
+> Without this rule, BirdNET-Go sends only species it has never heard before.
 
 The Featherframe webapp shows how many detections have arrived. To check the connection, click **Test** on the webhook provider in BirdNET-Go. The Featherframe webapp then shows **Test received**.
 
-If **Rules** asks you to update your database, update it first from BirdNET-Go's **System** page. You need a BirdNET-Go release from October 2025 or later.
 
 **Shared secret (optional):** as with BirdNET-Pi, a shared secret is added to the end of the webhook URL. Copy the URL again after you set it.
 

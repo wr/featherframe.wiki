@@ -17,6 +17,7 @@
 ## Buttons
 
 The XIAO boards come with four buttons, shown in order below:
+
 |   |   |
 | --- | --- |
 | **USB-C**| Power input and [USB firmware flashing](Flash-the-frame) |

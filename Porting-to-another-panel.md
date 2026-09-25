@@ -8,9 +8,10 @@ Each frame reports its screen's size, color format, and supported rotations when
 3. Set `custom_bake` to your screen's size, and `FF_SCREENS_HEADER` to its `--out` path. The build then renders the startup, setup, and error screens at your screen's size.
 4. In `firmware/lib/driver/driver.h`, choose your screen's Seeed_GFX setup. If you use a different driver library, replace `fullPaint()` in `firmware/src/main.cpp`.
 
-On a ported screen, every change refreshes the whole screen, as on the EE02 kit.
+> [!NOTE]
+> On a ported screen, every change refreshes the whole screen, as on the EE02 kit.
 
-Requirements:
+## Requirements
 
 - The screen must support 16 shades of gray, or Spectra 6 colors with `-DFF_GENERIC_INKS`.
 - A screen that isn't 3:4 shows the same picture, centered, with extra paper around it.

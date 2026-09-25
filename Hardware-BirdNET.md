@@ -28,7 +28,7 @@ Don't have a station at all? You can use any public station on [BirdWeather](htt
 
 - Use a **64-bit** OS.
 - Use a **high-endurance** microSD card, 64 GB or more. Recording all day wears out ordinary cards.
-- Wired Ethernet is more reliable than Wi-Fi, if you can reach.
+- Wired Ethernet is more reliable than Wi-Fi, if a cable can reach.
 
 Featherframe can run on the same computer. See [Install the server](Install-the-server#on-your-birdnet-device).
 
