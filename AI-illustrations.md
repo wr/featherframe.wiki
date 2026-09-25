@@ -1,4 +1,16 @@
-Featherframe works without AI. Species Audubon painted get his illustration. Other species get a name card: their name set in type.
+## A note on AI
+
+AI image generation is polarizing. I know. Here's why it's in Featherframe, and what it asks of you.
+
+**It's off by default.** Featherframe never asks you to turn it on, and nothing is missing if you don't. Species Audubon painted get his illustration. Other species get a name card: their name set in type.
+
+**It's there for the birds Audubon never painted.** Many species you'll hear aren't in his plates. For those, I'd rather show *something* than *nothing*.
+
+**It's not slop.** A lot of work goes into getting each bird right and keeping it true to Audubon's style. The model is shown Audubon's own illustrations of similar birds, given a written description of the species, and asked for a composition in the way he laid out his plates. The prompt is long and deliberate. [How an AI illustration is made](#how-an-ai-illustration-is-made) has the details.
+
+**If you use it, it's your key and your bill.** Featherframe keeps costs low: one illustration per species, kept forever, and at most one collage a day. The estimates below are as honest as I can make them, but prices change and your use is your own. You use your API key at your own risk.
+
+## AI features
 
 With an image API key, you can turn on two features in **Image generation**:
 
