@@ -65,7 +65,7 @@ BirdNET-Go sends each detection to Featherframe. The Featherframe webapp shows h
 
 - In BirdNET-Go, go to **Settings → Notifications → Channels**. Check that **Enable Push Notifications** is ticked, the Featherframe provider is turned on, and its webhook URL matches the one in your Featherframe webapp. Use the copy button.
 - If you set a shared secret, the URL must end with `/<secret>`.
-- Click **Test Provider**, then reload the Featherframe webapp. If the Featherframe webapp doesn't show **Test received**, BirdNET-Go can't reach Featherframe. If you run Featherframe yourself, both must be on the same network.
+- Click **Test Provider**, then reload the Featherframe webapp. The play button on a rule doesn't reach Featherframe: BirdNET-Go sends rule tests to its notification bell only. If the Featherframe webapp doesn't show **Test received**, BirdNET-Go can't reach Featherframe. If you run Featherframe yourself, both must be on the same network.
 
 **Test received, but only new species arrive**
 
