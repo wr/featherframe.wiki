@@ -42,8 +42,8 @@ To check your detection source, click **Test connection** in your Featherframe w
 
 **"Not reachable"**
 
-- Check the station ID. You can paste your station's URL from [app.birdweather.com/stations](https://app.birdweather.com/stations).
-- The device running Featherframe must be connected to the internet.
+- Check the station ID. You can paste your station's page URL instead, like `https://app.birdweather.com/stations/12345`. Find it by opening your station on [app.birdweather.com](https://app.birdweather.com).
+- The device running the Featherframe webapp must be connected to the internet.
 
 ### BirdNET-Pi
 
