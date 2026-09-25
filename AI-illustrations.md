@@ -42,7 +42,7 @@ Measured with `gpt-image-2.5-sunburst` and three of Audubon's illustrations as r
 
 **AI collages, per month:**
 
-How many collages you pay for depends on the collage interval and how often the day's species change. On a quiet day, it can be one. On a busy day with the default 6-hour interval, it can be five: one at each redraw, plus the one overnight.
+How many collages you pay for depends on the collage interval and how often the day's species change. On a quiet day, it can be one. On a busy day with the default 6-hour interval, it can be up to about five: one at each redraw, plus the one overnight.
 
 | Provider | One a day | Five a day |
 |---|---|---|
