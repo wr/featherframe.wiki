@@ -58,17 +58,17 @@ BirdNET-Pi sends each detection to Featherframe. The Featherframe webapp shows h
 
 ### BirdNET-Go
 
-Featherframe asks BirdNET-Go for new detections.
+BirdNET-Go sends each detection to Featherframe. The Featherframe webapp shows how many detections have arrived.
 
-**"Not reachable"**
+**"0 received"**
 
-- Check the URL. Include `http://`, BirdNET-Go's address, and its port, with nothing after it. For example: `http://10.0.1.50:8080`.
-- From the device running Featherframe, run: `curl http://<birdnet-go-address>/api/v2/detections?numResults=1`
-- Both must be on the same network, and no firewall can block the port.
+- In BirdNET-Go, go to **Settings → Notifications → Channels**. Check that push notifications are on and that the webhook URL matches the one in your Featherframe webapp. Use the copy button.
+- If you set a shared secret, the URL must end with `/<secret>`.
+- Click **Test** on the webhook provider. If the Featherframe webapp doesn't show **Test received**, BirdNET-Go can't reach Featherframe. If you run Featherframe yourself, both must be on the same network.
 
-**"Connected, no detections yet"**
+**Test received, but only new species arrive**
 
-- Wait for a detection, or lower the confidence threshold in BirdNET-Go.
+- Check the rule under **Rules**: event **Detection Occurred**, action **Push notification**, cooldown **0**. With a cooldown, BirdNET-Go sends one detection per cooldown for all species together.
 
 ### Local database
 

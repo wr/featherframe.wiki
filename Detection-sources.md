@@ -4,7 +4,7 @@ Featherframe shows the species your detector hears. Choose your detector in the 
 |---|---|---|
 | [BirdWeather](#birdweather) | Yes | Yes |
 | [BirdNET-Pi](#birdnet-pi) | Yes | Yes |
-| [BirdNET-Go](#birdnet-go) | Through BirdWeather | Yes |
+| [BirdNET-Go](#birdnet-go) | Yes | Yes |
 | [Local database](#local-database) | No | Yes |
 
 ## BirdWeather
@@ -31,13 +31,24 @@ The Featherframe webapp shows how many detections have arrived. Send a test noti
 
 ## BirdNET-Go
 
-**On your BirdNET device:** Featherframe asks BirdNET-Go for new detections.
+BirdNET-Go sends each detection to Featherframe through a webhook.
 
-1. Set **Source** to **BirdNET-Go**.
-2. Enter BirdNET-Go's address with `http://` and its port, for example `http://localhost:8080`.
-3. Click **Test connection**, then **Save settings**.
+1. In the Featherframe webapp, set **Source** to **BirdNET-Go**, then click **Save settings**. It shows a webhook URL with a copy button.
+2. In BirdNET-Go, go to **Settings → Notifications → Channels**. Turn on push notifications.
+3. Click **Add Provider**, choose **Webhook**, and paste the webhook URL. Leave the method as **POST**. Click **Save Provider**.
+4. Go to **Rules** and click **New Rule**:
+   - **Object Type:** Detection
+   - **Event:** Detection Occurred
+   - **Actions:** Push notification
+   - **Cooldown:** 0
 
-**Hosted:** turn on BirdWeather uploads in BirdNET-Go, then use [BirdWeather](#birdweather) as your source.
+   Save the rule. Without it, BirdNET-Go sends only species it has never heard before.
+
+The Featherframe webapp shows how many detections have arrived. To check the connection, click **Test** on the webhook provider in BirdNET-Go. The Featherframe webapp then shows **Test received**.
+
+If **Rules** asks you to update your database, update it first from BirdNET-Go's **System** page. You need a BirdNET-Go release from October 2025 or later.
+
+**Shared secret (optional):** as with BirdNET-Pi, a shared secret is added to the end of the webhook URL. Copy the URL again after you set it.
 
 ## Local database
 
