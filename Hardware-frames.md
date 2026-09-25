@@ -1,6 +1,6 @@
 What to put on the wall. You need one screen per frame, and you can have as many frames as you like.
 
-## The short answer
+## Recommended
 
 Get the **EE03 kit**, a frame, and a USB-C power supply. Or buy one ready-made from [Wells Workshop](https://shop.wells.ee).
 
@@ -20,20 +20,20 @@ Featherframe's firmware runs on two kits from Seeed Studio. Each is an e-paper s
 
 Both are portrait, 3:4, and look like paper: no glow, readable in sunlight, and no power used to keep a picture up.
 
-**Which one?** The EE03 changes quickly and quietly, so it keeps up with every new species. The EE02's 30-second change is slow enough that it's better on the collage, which changes a few times a day.
+The EE03 changes quickly and quietly, so it keeps up with every new species. The EE02's 30-second change is slow enough that it's better on the collage, which changes a few times a day.
 
 ## The frame
 
 - **[A photo frame](https://amzn.to/3V1nJFo)**: I really like this one from Homeforia.
 - Any frame deep enough for the driver board works. Leave the buttons where you can reach them.
-- A paper mat over the screen looks great. Set the mat's size under the frame's **Advanced** settings so the picture lines up with it. See [Settings](Settings).
+- If you use a paper mat over the screen, set the mat's size under the frame's **Advanced** settings so the picture lines up with it. See [Settings](Settings).
 
 ## Power
 
 - **USB-C** (recommended): any phone charger. New pictures show up right away.
 - **Battery**: a protected single-cell (1S) LiPo with a JST-PH connector. A 2000 mAh cell lasts weeks to months. See [Battery](Battery).
 
-## Already have a screen?
+## Other screens
 
 You don't need a kit. These show the same pictures:
 
@@ -46,10 +46,8 @@ You don't need a kit. These show the same pictures:
 
 Setup for each is on [Other screens](Other-screens).
 
-## Something else?
+## Other e-paper screens
 
 Any e-paper screen with 16 shades of gray or Spectra 6 color can be ported. The server already renders for any size. See [Porting to another panel](Porting-to-another-panel).
 
-## Next
-
-[Build the frame](Build-the-frame) → [Flash the frame](Flash-the-frame) → [Add a frame](Add-a-frame)
+Next: [Build the frame](Build-the-frame).

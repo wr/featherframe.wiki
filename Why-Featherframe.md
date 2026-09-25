@@ -2,7 +2,7 @@
 
 ## A station hears more than you do
 
-A BirdNET station in the backyard is a quiet revelation. It hears dozens of species a day, most of which you'd never notice. But all of it lives in a dashboard on a phone or a laptop, and you have to go and look.
+A BirdNET station in the backyard hears dozens of species a day, most of which you'd never notice. But all of it lives in a dashboard on a phone or a laptop, and you have to go and look.
 
 I wanted it on the wall instead: something you pass in the hall and glance at, the way you'd glance out the window.
 
