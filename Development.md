@@ -2,7 +2,7 @@ Run these from the repository root.
 
 ```bash
 make venv              # set up Python for the server
-make plates            # download Audubon's illustrations
+make plates            # download the illustrations
 make preview           # render a sample Northern Cardinal to test_output/
 make preview-all       # render every species with an illustration
 make preview-collage   # render a daily collage

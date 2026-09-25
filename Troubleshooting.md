@@ -29,7 +29,7 @@ If a frame can't reach its own server, it uses any other Featherframe server on 
 1. Stop the other server. The frame returns to its own server.
 2. Start any test server with `FEATHERFRAME_NO_MDNS=1` so frames don't find it.
 
-### Audubon's illustrations are missing
+### Illustrations are missing
 
 Run the download again. It only downloads what's missing.
 

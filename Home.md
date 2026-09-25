@@ -1,4 +1,4 @@
-Featherframe shows the birds your BirdNET or BirdWeather station identifies as Audubon's illustrations on an e-paper frame.
+Featherframe shows the birds your BirdNET or BirdWeather station identifies as illustrations from Audubon's and Gould's books, on an e-paper frame.
 
 ## Start here
 

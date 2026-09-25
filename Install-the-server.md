@@ -32,7 +32,7 @@ You can install the Featherframe webapp alongside [BirdNET-Pi](https://github.co
 ### What the installer does
 
 - Installs Featherframe and its Python packages.
-- Downloads the Audubon illustrations Featherframe uses (about 2.7 GB).
+- Downloads the illustrations Featherframe uses from Audubon's and Gould's books (about 7 GB).
 - Starts Featherframe now and each time the device starts, at low priority so BirdNET runs first.
 
 ### Installer options
@@ -40,7 +40,7 @@ You can install the Featherframe webapp alongside [BirdNET-Pi](https://github.co
 | Option | What it does |
 |---|---|
 | `--port 9000` | Uses port 9000 instead of 8181. |
-| `--skip-plates` | Doesn't download Audubon's illustrations. Run `./install.sh` again later to download them. |
+| `--skip-plates` | Doesn't download the illustrations. Run `./install.sh` again later to download them. |
 | `--all-plates` | Downloads all 435 of Audubon's illustrations (about 2.9 GB), not only the ones Featherframe uses. |
 | `--no-service` | Doesn't start Featherframe automatically. |
 | `--check` | Lists what the installer would change, and changes nothing. |
@@ -96,7 +96,7 @@ Featherframe runs in Docker on any Linux machine on the same network as your Bir
 5. Go to **Detection source** and [connect your source](Detection-sources).
 6. [Flash](Flash-the-frame) and [add](Add-a-frame) your frame.
 
-Settings, frames and AI illustrations are kept in the `data` folder beside `docker-compose.yml`. Audubon's illustrations aren't downloaded up front: each one is fetched the first time it's needed.
+Settings, frames and AI illustrations are kept in the `data` folder beside `docker-compose.yml`. The illustrations aren't downloaded up front: each one is fetched the first time it's needed.
 
 ### Frames find the server by themselves
 

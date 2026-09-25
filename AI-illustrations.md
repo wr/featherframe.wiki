@@ -2,9 +2,9 @@
 
 AI image generation is polarizing. I know. Here's why it's in Featherframe, and what it asks of you.
 
-**It's off by default.** Featherframe never asks you to turn it on, and nothing is missing if you don't. Species Audubon painted get his illustration. Other species get a name card: their name set in type.
+**It's off by default.** Featherframe never asks you to turn it on, and nothing is missing if you don't. Species in Audubon's or Gould's books get their illustration. Other species get a name card: their name set in type.
 
-**It's there for the birds Audubon never painted.** Many species you'll hear aren't in his plates. For those, I'd rather show *something* than *nothing*.
+**It's there for the birds no book has.** Some species you'll hear aren't in Audubon's or Gould's plates. For those, I'd rather show *something* than *nothing*.
 
 **It's not slop.** A lot of work goes into getting each bird right and keeping it true to Audubon's style. The model is shown Audubon's own illustrations of similar birds, given a written description of the species, and asked for a composition in the way he laid out his plates. The prompt is long and deliberate. [How AI illustrations are made](How-AI-illustrations-are-made) has the details.
 
@@ -14,7 +14,7 @@ AI image generation is polarizing. I know. Here's why it's in Featherframe, and 
 
 With an image API key, you can turn on two features in **Image generation**:
 
-- **AI illustrations** for species Audubon never painted, generated in his style.
+- **AI illustrations** for species no book has, generated in Audubon's style.
 - **AI collages** that show the day's species together in one scene, instead of a grid.
 
 ## When you pay

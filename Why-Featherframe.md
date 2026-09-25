@@ -12,7 +12,7 @@ John James Audubon painted 435 plates of North American birds for *The Birds of 
 
 They were engraved, which is why they look so good on e-paper. An engraving is lines and dots of ink on paper. So is an e-paper screen. On a 16-gray screen, a plate looks like the print it came from.
 
-For listeners in Europe, Featherframe also has John Gould's *The Birds of Europe* (1832–1837), drawn and lithographed in the same era.
+Featherframe also has John Gould's *The Birds of Europe*, *The Birds of Australia* and *The Birds of Asia*, drawn and lithographed in the same era. In **Settings**, **Region** picks which book comes first.
 
 ## Why e-paper
 
@@ -29,7 +29,7 @@ For listeners in Europe, Featherframe also has John Gould's *The Birds of Europe
 
 ## Why AI, at all
 
-Many species you'll hear aren't in Audubon's plates. For those, Featherframe shows a name card, or, if you turn it on, an illustration generated in his style. It's optional, it's your key, and I've tried hard to make it worthy of the plates around it. See [AI illustrations](AI-illustrations).
+Some species you'll hear aren't in any of the books. For those, Featherframe shows a name card, or, if you turn it on, an illustration generated in his style. It's optional, it's your key, and I've tried hard to make it worthy of the plates around it. See [AI illustrations](AI-illustrations).
 
 ## Support it
 

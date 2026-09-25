@@ -51,5 +51,6 @@ All public domain.
 - [Audubon.org: Birds of America](https://www.audubon.org/art/birds-of-america): every plate, with Audubon's own text.
 - [University of Pittsburgh](https://digital.library.pitt.edu/collection/audubons-birds-america): high-resolution scans of all 435 plates.
 - [Biodiversity Heritage Library](https://www.biodiversitylibrary.org/bibliography/127207): the smaller octavo edition, page by page.
-- [Biodiversity Heritage Library: Gould's *The Birds of Europe*](https://www.biodiversitylibrary.org/): the scans Featherframe's European plates come from.
+- [Biodiversity Heritage Library](https://www.biodiversitylibrary.org/): the Smithsonian's scans of Gould's books, where Featherframe's Gould plates come from.
+- [wr/historical-bird-plates](https://github.com/wr/historical-bird-plates): Featherframe's species identifications for every plate, and the cleaned Gould plates, as open data (CC0).
 - [nathanbuchar/audubon-bird-plates](https://github.com/nathanbuchar/audubon-bird-plates): all 435 as image files. Featherframe's plates come from here.

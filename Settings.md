@@ -33,7 +33,7 @@ These settings apply to every frame.
 - **Detection source**: BirdWeather, BirdNET-Pi, BirdNET-Go, or a local database. See [Detection sources](Detection-sources). To hide species, open **Blocked species** and enter one name per line. Set the confidence threshold in your detector, not here.
 - **Image generation**: optional. See [AI illustrations](AI-illustrations).
 - **Individual detections**:
-  - **Region**: which book of illustrations to use first. Only Audubon's North America is available now.
+  - **Region**: which book of illustrations to use first: Audubon's North America, or Gould's Europe, Australia or Asia. The other books fill in species the first one doesn't have.
   - Whether to generate an AI illustration for species that have none.
 - **Collage**:
   - How often it's rebuilt during the day.
