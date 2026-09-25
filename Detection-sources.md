@@ -30,7 +30,7 @@ BirdNET-Pi sends each detection to Featherframe as a notification.
 
 The Featherframe webapp shows how many detections have arrived. Send a test notification from BirdNET-Pi to check.
 
-**Shared secret (optional):** on your home network, set a shared secret so only your BirdNET-Pi can send detections. It's added to the end of the Apprise URL, so copy the URL again after you set it.
+The URL ends with a code that only your Featherframe knows. To make a new one, click the refresh button next to the URL, then paste the new URL into BirdNET-Pi. The old URL stops working.
 
 ## BirdNET-Go
 
@@ -50,7 +50,7 @@ BirdNET-Go sends each detection to Featherframe through a webhook.
    - **Notification Types:** Bird detections only
 
    Click **Save Provider**.
-4. In the Featherframe webapp, click **Download rule**. In BirdNET-Go, open the **Rules** tab, click **Import**, and choose the downloaded file.
+4. In the Featherframe webapp, click **this rule file** in step 3 to download it. In BirdNET-Go, open the **Rules** tab, click **Import**, and choose the downloaded file.
 
    To create the rule yourself instead, click **New Rule**:
    - **Name:** Featherframe
@@ -67,7 +67,7 @@ BirdNET-Go sends each detection to Featherframe through a webhook.
 To check the connection, click **Test Provider** on the **Channels** tab. Reload the Featherframe webapp: it shows **Test received**, and then how many detections have arrived.
 
 
-**Shared secret (optional):** as with BirdNET-Pi, a shared secret is added to the end of the webhook URL. Copy the URL again after you set it.
+As with BirdNET-Pi, the refresh button next to the URL makes a new one. Paste it into BirdNET-Go afterwards.
 
 ## Local database
 
