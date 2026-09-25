@@ -34,6 +34,7 @@ Featherframe shows the birds your BirdNET or BirdWeather station identifies as i
 - [How it works](How-it-works)
 - [Porting to another panel](Porting-to-another-panel)
 - [Development](Development): previews, tests, and `make` commands
+- [Style guide](Style-guide): how Featherframe writes, and the words it uses
 
 ## More
 

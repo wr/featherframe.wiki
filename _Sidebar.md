@@ -30,6 +30,7 @@
 - [How it works](How-it-works)
 - [Porting to another panel](Porting-to-another-panel)
 - [Development](Development)
+- [Style guide](Style-guide)
 
 **More**
 - [Sibling projects](Sibling-projects)
