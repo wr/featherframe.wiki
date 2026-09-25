@@ -10,46 +10,6 @@ If you don't have a BirdNET device, or don't want to run Featherframe yourself, 
 2. In the Featherframe webapp, go to **Detection source** and [connect your source](Detection-sources).
 3. [Flash](Flash-the-frame) and [add](Add-a-frame) your frame.
 
-## On a NAS or home server
-
-Featherframe runs in Docker on any Linux machine on the same network as your BirdNET device and frames.
-
-1. Make a folder for Featherframe, and download [docker-compose.yml](https://github.com/wr/featherframe/blob/main/docker-compose.yml) into it.
-2. In `docker-compose.yml`, set `TZ` to your time zone, for example `Europe/London`.
-3. In that folder, run:
-
-   ```bash
-   docker compose up -d
-   ```
-
-4. Open `http://<your server>:8181`.
-5. Go to **Detection source** and [connect your source](Detection-sources).
-6. [Flash](Flash-the-frame) and [add](Add-a-frame) your frame.
-
-Settings, frames and AI illustrations are kept in the `data` folder beside `docker-compose.yml`. Audubon's illustrations aren't downloaded up front: each one is fetched the first time it's needed.
-
-### Frames find the server by themselves
-
-The container uses host networking, so frames on your network find the server with no address to type in. Host networking needs Linux, which most NASes run.
-
-If you can't use host networking, for example on Docker Desktop:
-
-1. In `docker-compose.yml`, delete `network_mode: host`, and uncomment `ports` and `FEATHERFRAME_NO_MDNS`.
-2. When you set up each frame's Wi-Fi, enter `http://<your server>:8181` as its server address.
-
-### Update
-
-```bash
-docker compose pull && docker compose up -d
-```
-
-### Forgot the password
-
-```bash
-docker compose exec featherframe python -m featherframe --clear-password
-docker compose restart
-```
-
 ## On your BirdNET device
 
 You can install the Featherframe webapp alongside [BirdNET-Pi](https://github.com/Nachtzuster/BirdNET-Pi) or [BirdNET-Go](https://github.com/tphakala/birdnet-go) on a Raspberry Pi or home server.
@@ -114,3 +74,43 @@ If you forget the password, run this command, then restart Featherframe:
 ```
 
 If you changed Featherframe's data folder, run the command with the same `FEATHERFRAME_*` settings as the service.
+
+## On a NAS or home server
+
+Featherframe runs in Docker on any Linux machine on the same network as your BirdNET device and frames.
+
+1. Make a folder for Featherframe, and download [docker-compose.yml](https://github.com/wr/featherframe/blob/main/docker-compose.yml) into it.
+2. In `docker-compose.yml`, set `TZ` to your time zone, for example `Europe/London`.
+3. In that folder, run:
+
+   ```bash
+   docker compose up -d
+   ```
+
+4. Open `http://<your server>:8181`.
+5. Go to **Detection source** and [connect your source](Detection-sources).
+6. [Flash](Flash-the-frame) and [add](Add-a-frame) your frame.
+
+Settings, frames and AI illustrations are kept in the `data` folder beside `docker-compose.yml`. Audubon's illustrations aren't downloaded up front: each one is fetched the first time it's needed.
+
+### Frames find the server by themselves
+
+The container uses host networking, so frames on your network find the server with no address to type in. Host networking needs Linux, which most NASes run.
+
+If you can't use host networking, for example on Docker Desktop:
+
+1. In `docker-compose.yml`, delete `network_mode: host`, and uncomment `ports` and `FEATHERFRAME_NO_MDNS`.
+2. When you set up each frame's Wi-Fi, enter `http://<your server>:8181` as its server address.
+
+### Update
+
+```bash
+docker compose pull && docker compose up -d
+```
+
+### Forgot the password
+
+```bash
+docker compose exec featherframe python -m featherframe --clear-password
+docker compose restart
+```
