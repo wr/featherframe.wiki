@@ -12,6 +12,7 @@
 - [Settings](Settings)
 - [Species and illustrations](Species-and-illustrations)
 - [AI illustrations](AI-illustrations)
+- [How AI illustrations are made](How-AI-illustrations-are-made)
 - [Battery](Battery)
 - [Troubleshooting](Troubleshooting)
 
