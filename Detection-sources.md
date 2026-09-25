@@ -3,7 +3,7 @@ Featherframe shows the species your detector hears. Choose your detector in the 
 > [!NOTE]
 > Featherframe only reads your detections. It never changes your detector's settings or data.
 
-| Source | Hosted | On your BirdNET device |
+| Source | Hosted | Self-hosted |
 |---|---|---|
 | [BirdWeather](#birdweather) | Yes | Yes |
 | [BirdNET-Pi](#birdnet-pi) | Yes | Yes |
