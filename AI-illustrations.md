@@ -40,16 +40,18 @@ Prices change. These are estimates from the providers' prices when this was writ
 
 Measured with `gpt-image-2.5-sunburst` and three of Audubon's illustrations as references. The references cost about $0.02 of every image, so Low saves little. In tests, Low blurred faces and small details. Medium to Max differed mostly in fine lines, which the grayscale screen mostly hides.
 
-**AI collages, per month, at about one a day:**
+**AI collages, per month:**
 
-| Provider | Cost |
-|---|---|
-| OpenAI | $1–2, by quality |
-| Google Gemini | $0.30–1, by quality |
-| Replicate | $2–5, by model |
-| Your own server | Free |
+How many collages you pay for depends on the collage interval and how often the day's species change. On a quiet day, it can be one. On a busy day with the default 6-hour interval, it can be five: one at each redraw, plus the one overnight.
 
-A frame that shows the collage all day generates a new one each time a new species is heard, at most once per collage interval.
+| Provider | One a day | Five a day |
+|---|---|---|
+| OpenAI | $1–2, by quality | $5–10 |
+| Google Gemini | $0.30–1, by quality | $1.50–5 |
+| Replicate | $2–5, by model | $10–25 |
+| Your own server | Free | Free |
+
+A longer collage interval means fewer collages.
 
 **AI illustrations** cost much less, because you pay once per species. Most homes add a few new species a month, which costs less than $1.
 
