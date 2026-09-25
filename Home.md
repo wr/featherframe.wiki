@@ -1,5 +1,3 @@
-> **This wiki is a draft.** For a short overview, see the [README](https://github.com/wr/featherframe#readme).
-
 Featherframe shows the birds your BirdNET or BirdWeather station identifies as Audubon's illustrations on an e-paper frame.
 
 ## Set up
