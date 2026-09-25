@@ -8,7 +8,7 @@ Every new screen must be added in your Featherframe webapp before it shows anyth
 
 ## On your BirdNET device
 
-1. The frame shows **Add this frame on the Featherframe page**.
+1. The frame shows **Add this frame on the Featherframe webapp**.
 2. In your Featherframe webapp, the frame is at the top of the **Frames** section.
 3. Click **Add**.
 
