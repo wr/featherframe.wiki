@@ -81,7 +81,7 @@ Before anything is drawn, a text model plays a naturalist briefing an illustrato
 
 It also lists four to six real plants tied to the species: food, host, nest site, or habitat. Each comes with its Latin name, a season, and how it looks at that one stage of its year: leaf shape, growth habit, and whether it carries bud, flower, or fruit. The list leans toward flowering shrubs, vines, brambles, and herbs where that's true, the way Audubon's plates do, instead of filling up with trees.
 
-Last, it says whether the species is a bird. BirdNET also hears katydids, cicadas, and bats. Before the brief, they came back with feathers.
+Last, it says whether the species is a bird. BirdNET also hears katydids, cicadas, and bats. Before the brief, they came back with feathers, because AI can be dumb.
 
 The ornithologist is asked to state only established fact. Its brief is written once per species and kept.
 
