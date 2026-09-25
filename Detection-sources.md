@@ -50,7 +50,9 @@ BirdNET-Go sends each detection to Featherframe through a webhook.
    - **Notification Types:** Bird detections only
 
    Click **Save Provider**.
-4. Open the **Rules** tab and click **New Rule**:
+4. In the Featherframe webapp, click **Download rule**. In BirdNET-Go, open the **Rules** tab, click **Import**, and choose the downloaded file.
+
+   To create the rule yourself instead, click **New Rule**:
    - **Name:** Featherframe
    - **Object Type:** Detection
    - **Event:** Detection Occurred
