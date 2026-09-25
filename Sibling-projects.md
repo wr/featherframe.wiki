@@ -9,6 +9,7 @@ To suggest a project, [open an issue](https://github.com/wr/featherframe/issues/
 | [inky-bird-frame](https://github.com/veteranbv/inky-bird-frame) | A color e-paper field journal for Pimoroni Inky screens. Pulls from BirdNET, BirdWeather, eBird, iNaturalist, and Bird Buddy. | Yes |
 | [AvianVisitors](https://github.com/Twarner491/AvianVisitors) | A live collage of the birds at your window, from your own mic or a BirdWeather station, with an optional frame to build. | Yes |
 | [HABirdDashboard](https://github.com/adamoberley/HABirdDashboard) | A Home Assistant card showing BirdNET-Go detections as a collage, sized by how often each species calls. | Yes |
+| [fugleramme](https://github.com/arnegiacomo/fugleramme) | A Raspberry Pi frame that shows the species BirdNET-Go hears as 1800s illustrations, on a color e-paper panel, a TV, or any screen. | Yes |
 | [BirdNetDisplay](https://github.com/ThomDyson/BirdNetDisplay) | A small desk display for BirdNET-Pi on an ESP32 "Cheap Yellow Display". | Yes |
 
 ## BirdNET software
