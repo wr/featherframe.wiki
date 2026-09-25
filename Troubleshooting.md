@@ -13,7 +13,7 @@ This is often on purpose. Featherframe waits:
 
 ### The frame doesn't check in
 
-If your frame has a [status light](Build-the-frame#status-light-optional), red means it can't join Wi-Fi and orange means it can't reach the server.
+If your frame has a [status LED](Status-LED), red means it can't join Wi-Fi and orange means it can't reach the server.
 
 1. Open `http://<your-server>/api/status` and find `mdns.advertised`.
 2. If it's `false`, the server can't announce itself on your network. Run `./install.sh` again.

@@ -12,6 +12,7 @@
 **Set up**
 - [Install the server](Install-the-server)
 - [Build the frame](Build-the-frame)
+- [Status LED](Status-LED)
 - [Flash the frame](Flash-the-frame)
 - [Add a frame](Add-a-frame)
 - [Detection sources](Detection-sources)
