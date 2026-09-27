@@ -6,7 +6,7 @@ AI image generation is polarizing. I know. Here's why it's in Featherframe, and 
 
 **It's there for the birds no book has.** Some species you'll hear aren't in Audubon's or Gould's books. For those, I'd rather show *something* than *nothing*.
 
-**It's not slop.** A lot of work goes into getting each bird right and keeping it true to Audubon's style. The model is shown Audubon's own illustrations of similar birds, given a written description of the species, and asked for a composition in the way he laid out his plates. The prompt is long and deliberate. [How AI illustrations are made](How-AI-illustrations-are-made) has the details.
+**It's not slop.** A lot of work goes into getting each bird right and keeping it true to Audubon's style. The model is shown Audubon's own illustrations of similar birds, given a written description of the species, and asked for a composition in the way he laid out his plates, the sheets of his book. The prompt is long and deliberate. [How AI illustrations are made](How-AI-illustrations-are-made) has the details.
 
 **If you use it, it's your key and your bill.** Featherframe keeps costs low: it generates an illustration once per species and keeps it until you regenerate it, and it generates a new collage only when the collage is due to be redrawn and the day's species have changed since the last one. The estimates below are as honest as I can make them, but prices change and your use is your own. You use your API key at your own risk.
 
@@ -87,4 +87,4 @@ It doesn't send your detections, location, or settings. With the collage's **Tre
 - **Regenerate:** generates a new illustration with a new composition. If it fails, the old one stays.
 - **Remove:** deletes the illustration. If AI illustrations are on, the next detection generates a new one.
 - **Download a backup:** saves every AI illustration as a zip file. AI illustrations are stored only on your server, so back them up before you move or reinstall it.
-- **Restore from a backup:** restores AI illustrations. It never replaces an illustration with an older one.
+- **Restore from a backup…:** restores AI illustrations. It never replaces an illustration with an older one.

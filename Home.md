@@ -10,7 +10,7 @@ For a frame you bought or were given, on Featherframe Cloud.
 
 ## Use
 
-- [Settings](Settings)
+- [Settings](Settings): every setting, each frame's and the household's
 - [Add a frame](Add-a-frame): another frame, a TRMNL, or a tablet
 - [Detection sources](Detection-sources): BirdWeather, BirdNET-Pi, or BirdNET-Go
 - [Other screens](Other-screens): tablets, TRMNL, Kobo, and Kindle
@@ -33,13 +33,13 @@ What you need to know and buy, and how to start.
 
 ## About
 
-- [Why Featherframe](Why-Featherframe)
+- [Why Featherframe](Why-Featherframe): why it exists, and what it cares about
 - [About BirdNET](About-BirdNET): what hears the birds, and how
 - [Sibling projects](Sibling-projects): other bird frames, BirdNET tools, and backyard bird projects
 
 ## Develop
 
-- [How it works](How-it-works)
-- [Porting to another panel](Porting-to-another-panel)
+- [How it works](How-it-works): the server, the firmware, and the picture format
+- [Porting to another panel](Porting-to-another-panel): run the firmware on another e-paper screen
 - [Development](Development): previews, tests, and `make` commands
 - [Style guide](Style-guide): how Featherframe writes, and the words it uses

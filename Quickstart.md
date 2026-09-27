@@ -12,7 +12,7 @@ If you have a ready-made frame, see [Set up your frame](Set-up-your-frame) inste
 
 Choose one. See [Install the server](Install-the-server).
 
-**Featherframe Cloud:** join the waitlist at [featherframe.app](https://featherframe.app), and confirm your address from the email it sends. You'll get an invitation by email.
+**Featherframe Cloud:** you need an invitation. See [Featherframe Cloud](Install-the-server#featherframe-cloud).
 
 **On your BirdNET device:**
 
@@ -35,7 +35,7 @@ Choose one. See [Install the server](Install-the-server).
    docker compose up -d
    ```
 
-3. Open `http://<your server>:8181`.
+3. Open `http://<your-server>:8181`.
 
 ## 2. Connect your detector
 
@@ -47,15 +47,15 @@ The Featherframe webapp shows how many detections have arrived.
 ## 3. Install the firmware
 
 1. Connect the frame to your computer with a USB-C cable.
-2. In your Featherframe webapp, in Chrome or Edge, click **⋯** in the **Frames** section, then **USB firmware update**.
+2. In your Featherframe webapp, in Chrome or Edge, click **⋯** in the **Frames** list, then **USB firmware update**.
 3. Choose your kit. On a self-hosted server, click **Open the flasher**.
 4. Click **Connect**, and choose your frame's port.
 5. Click **Install**, then enter your Wi-Fi details.
 
 ## 4. Add the frame
 
-- **Featherframe Cloud:** the frame shows a six-letter code. In the **Frames** section, click **⋯**, then **Pair a frame**, and enter the code.
-- **Self-hosted:** click **Add** next to the new frame at the top of the **Frames** section. If the frame shows a six-letter code instead, [connect it to your server](Flash-the-frame#connect-to-your-own-server).
+- **Featherframe Cloud:** the frame shows a six-letter code. In the **Frames** list, click **⋯**, then **Pair a frame**, and enter the code.
+- **Self-hosted:** click **Add** next to the new frame at the top of the **Frames** list. If the frame shows a six-letter code instead, [connect it to your server](Flash-the-frame#connect-to-your-own-server).
 
 See [Add a frame](Add-a-frame).
 
@@ -67,3 +67,5 @@ See [Add a frame](Add-a-frame).
 The frame shows a picture the next time your detector identifies a bird. To show one now, open **Tools** under the preview, type a species under **Manual override**, and click **Show**.
 
 If the frame doesn't show a picture, see [Troubleshooting](Troubleshooting).
+
+Next: [Your frame](Your-frame).

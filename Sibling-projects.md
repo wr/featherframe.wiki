@@ -45,7 +45,7 @@ More on building a station: [BirdNET hardware](Hardware-BirdNET).
 | [Project FeederWatch](https://feederwatch.org) | Count the birds at your feeder in winter, for science. | No |
 | [BirdCast](https://birdcast.org) | Live bird migration maps and forecasts from weather radar. | No |
 
-## Audubon's and Gould's plates
+## Audubon's and Gould's illustrations
 
 All public domain.
 
@@ -54,4 +54,4 @@ All public domain.
 - [Biodiversity Heritage Library](https://www.biodiversitylibrary.org/bibliography/127207): the smaller octavo edition, page by page.
 - [Biodiversity Heritage Library](https://www.biodiversitylibrary.org/): the Smithsonian's scans of Gould's books, where Featherframe's Gould illustrations come from.
 - [wr/historical-bird-plates](https://github.com/wr/historical-bird-plates): Featherframe's species identifications for every plate, and the cleaned Gould plates, as open data (CC0).
-- [nathanbuchar/audubon-bird-plates](https://github.com/nathanbuchar/audubon-bird-plates): all 435 as image files. Featherframe's plates come from here.
+- [nathanbuchar/audubon-bird-plates](https://github.com/nathanbuchar/audubon-bird-plates): all 435 as image files. Featherframe's Audubon illustrations come from here.

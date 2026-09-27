@@ -1,5 +1,12 @@
 Each frame reports its screen's size, color format, and supported rotations when it checks in. The server renders for whatever the frame reports, so porting to a new screen needs firmware changes only.
 
+## Requirements
+
+- The screen must support 16 shades of gray, or Spectra 6 colors with `-DFF_GENERIC_INKS`.
+- A screen that isn't 3:4 shows the same picture, centered, with extra paper around it.
+
+## Port the firmware
+
 1. In `firmware/platformio.ini`, copy the `generic_bench` environment.
 2. In your copy, set these build flags for your screen. They're described under **Panel** in `firmware/include/ff_config.h`.
    - `PANEL_W` and `PANEL_H`: the size in the orientation it hangs.
@@ -11,13 +18,9 @@ Each frame reports its screen's size, color format, and supported rotations when
 > [!NOTE]
 > On a ported screen, every change refreshes the whole screen, as on the EE02 kit.
 
-## Requirements
-
-- The screen must support 16 shades of gray, or Spectra 6 colors with `-DFF_GENERIC_INKS`.
-- A screen that isn't 3:4 shows the same picture, centered, with extra paper around it.
-
 To preview what the server will send, before you have the hardware:
 
 ```bash
-cd server && ./.venv/bin/python -m featherframe.preview --panel custom:800x480:gray16:90,270
+cd server
+./.venv/bin/python -m featherframe.preview --panel custom:800x480:gray16:90,270
 ```

@@ -17,7 +17,7 @@ It's made by the [K. Lisa Yang Center for Conservation Bioacoustics](https://www
 
 The current model, BirdNET V2.4, knows about 6,500 species worldwide. It runs comfortably on a Raspberry Pi.
 
-It isn't perfect. It mistakes some calls, and it hears insects, frogs, and other noises. A higher confidence threshold means fewer mistakes and fewer detections. For a species it has never heard before, Featherframe waits for a confident detection, or a second one at least 10 minutes after the first, to keep one-off mistakes off your wall.
+It isn't perfect. It mistakes some calls, and it hears insects, frogs, and other noises. A higher confidence threshold means fewer mistakes and fewer detections. For a species it has never heard before, Featherframe waits for a confident detection, or a second one at least 10 minutes after the first, so a one-off mistake isn't shown.
 
 ## How to get it
 

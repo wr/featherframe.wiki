@@ -1,4 +1,4 @@
-Find what your frame is showing, or what isn't working. [Your frame](Your-frame) explains each screen and light color.
+What to do when something isn't working. [Your frame](Your-frame) explains each screen and light color.
 
 ## The frame
 
@@ -6,7 +6,7 @@ Find what your frame is showing, or what isn't working. [Your frame](Your-frame)
 
 - Check that the USB-C cable is in and the outlet has power. With no power, the light is off.
 - E-paper keeps its last picture with the power off, so an old picture doesn't mean the frame is on.
-- The EE02 takes about 15 seconds to show its first screen.
+- A color frame takes about 15 seconds to show its first screen.
 
 ### The Wi-Fi setup page doesn't open
 
@@ -62,31 +62,31 @@ To check your detection source, click **Test connection** in your Featherframe w
 
 ### BirdWeather
 
-**"Not reachable"**
+**Not reachable**
 
 - Check the station ID. You can paste your station's page URL instead, like `https://app.birdweather.com/stations/12345`. Find it by opening your station on [app.birdweather.com](https://app.birdweather.com).
-- If you run Featherframe yourself, its device must be connected to the internet.
+- On a self-hosted server, its device must be connected to the internet.
 
 ### BirdNET-Pi
 
 BirdNET-Pi sends each detection to Featherframe. The Featherframe webapp shows how many detections have arrived.
 
-**"Waiting for the test"**
+**Waiting for the test**
 
-- In BirdNET-Pi, go to **Tools → Settings → Notifications**. Check that the Apprise URL and notification body match the ones in your Featherframe webapp. Use the copy buttons.
+- In BirdNET-Pi, go to **Tools** → **Settings** → **Notifications**. Check that the Apprise URL and notification body match the ones in your Featherframe webapp. Use the copy buttons.
 - If you made a new URL in the Featherframe webapp, paste it in again: the old one stops working.
 - Send a test notification from BirdNET-Pi, or wait for the next detection.
-- If you run Featherframe yourself, BirdNET-Pi must be able to reach it on your network.
+- On a self-hosted server, BirdNET-Pi must be able to reach it on your network.
 
 ### BirdNET-Go
 
 BirdNET-Go sends each detection to Featherframe. The Featherframe webapp shows how many detections have arrived.
 
-**"Waiting for the test"**
+**Waiting for the test**
 
-- In BirdNET-Go, go to **Settings → Notifications → Channels**. Check that **Enable Push Notifications** is ticked, the Featherframe provider is turned on, and its webhook URL matches the one in your Featherframe webapp. Use the copy button.
+- In BirdNET-Go, go to **Settings** → **Notifications** → **Channels**. Check that **Enable Push Notifications** is on, the Featherframe provider is turned on, and its webhook URL matches the one in your Featherframe webapp. Use the copy button.
 - If you made a new URL in the Featherframe webapp, paste it in again: the old one stops working.
-- Click **Test Provider**, then reload the Featherframe webapp. The play button on a rule doesn't reach Featherframe: BirdNET-Go sends rule tests to its notification bell only. If the Featherframe webapp doesn't show **Test received**, BirdNET-Go can't reach Featherframe. If you run Featherframe yourself, both must be on the same network.
+- Click **Test Provider**, then reload the Featherframe webapp. The play button on a rule doesn't reach Featherframe: BirdNET-Go sends rule tests to its notification bell only. If the Featherframe webapp doesn't show **Test received**, BirdNET-Go can't reach Featherframe. On a self-hosted server, both must be on the same network.
 
 **Test received, but only new species arrive**
 
@@ -105,8 +105,7 @@ If you don't finish within 10 minutes, the frame goes back to its old network.
 
 ### Give the frame away
 
-1. In your Featherframe webapp, click the frame in the **Frames** list, then click **Remove**.
-2. The frame shows a new setup code. The new owner follows [Set up your frame](Set-up-your-frame).
+In your Featherframe webapp, click the frame in the **Frames** list, then click **Remove**. The frame shows a new setup code, and the new owner follows [Set up your frame](Set-up-your-frame).
 
 ### Forget Wi-Fi
 
@@ -114,39 +113,14 @@ Hold **KEY2** while you plug the frame in. It forgets its Wi-Fi and opens **Feat
 
 ### Reset everything
 
-For a frame you built: the USB installer's **Erase** option clears everything the frame has saved. See [Flash the frame](Flash-the-frame).
+For a frame you built: the USB installer's **Erase device** option clears everything the frame has saved. See [Flash the frame](Flash-the-frame).
 
 > [!CAUTION]
 > Don't erase a frame from Wells Workshop. After an erase, a new owner can't set it up on Featherframe Cloud without help, though your own account can still add it with **Pair a frame**. To hand it on, [give it away](#give-the-frame-away) instead.
 
-## Your own server
+## Self-hosted
 
-### The frame doesn't find your server
-
-- If the frame shows a six-letter code, it's looking for Featherframe Cloud. [Connect it to your server](Flash-the-frame#connect-to-your-own-server).
-- Otherwise, open `http://<your-server>/api/status` and find `mdns.advertised`. If it's `false`, read `mdns.error` beside it. `disabled` means the server was started with this turned off. `zeroconf not installed` means run `./install.sh` again.
-- If your network blocks this kind of announcement, enter the server's address in the frame. See [Connect to your own server](Flash-the-frame#connect-to-your-own-server).
-
-### The frame shows pictures from a different server
-
-If a frame can't reach its own server, it uses any other Featherframe server on your network, like a test copy on a laptop.
-
-1. Stop the other server. The frame returns to its own server.
-2. Start any test server with `FEATHERFRAME_NO_MDNS=1` so frames don't find it.
-
-### Illustrations are missing
-
-Run the download again. It only downloads what's missing.
-
-```bash
-~/featherframe/server/.venv/bin/python ~/featherframe/server/scripts/fetch_plates.py
-```
-
-### Local database: "Not reachable"
-
-- Check the file's location. The default is `~/BirdNET-Pi/scripts/birds.db`.
-- The file must be on the same device as Featherframe. If BirdNET-Pi runs on another device, use [BirdNET-Pi notifications](Detection-sources#birdnet-pi) instead.
-- Check that the file exists and Featherframe can read it: `ls -l ~/BirdNET-Pi/scripts/birds.db`
+Problems with a server you run yourself are on [Install the server](Install-the-server#troubleshooting).
 
 ## Get help
 

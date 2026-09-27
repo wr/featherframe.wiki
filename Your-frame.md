@@ -2,7 +2,7 @@ What your frame's buttons do, what its light and screen are telling you, and whe
 
 ## Buttons
 
-From the USB-C port, the buttons are:
+Counting from the USB-C port, the buttons are:
 
 | Button | What it does |
 |---|---|
@@ -11,7 +11,7 @@ From the USB-C port, the buttons are:
 | **KEY2** | Show the frame's status for 5 minutes.<br>**Hold 3 seconds:** change Wi-Fi. See [Change Wi-Fi](Troubleshooting#change-wi-fi).<br>**Hold while plugging in:** forget Wi-Fi. |
 | **KEY3** | Restart the frame. |
 
-After a press, a label at the bottom of the picture says what happened. The EE03 also shows one while it works, such as **Loading image**. A label such as **Check failed** or **Collage failed** means the frame couldn't reach Featherframe: try again. **No collage yet** means today's collage hasn't been drawn.
+After a press, a label at the bottom of the picture says what happened. A gray frame also shows one while it works, such as **Loading image**. A label such as **Check failed** or **Collage failed** means the frame couldn't reach Featherframe: try again. **No collage yet** means today's collage hasn't been drawn.
 
 ## The light
 
@@ -33,10 +33,10 @@ If you built your frame, it has a light only if you [added one](Status-LED).
 
 | On the screen | What it means |
 |---|---|
-| Three setup steps and **Featherframe-Setup** | Wi-Fi setup is open. See [Set up your frame](Set-up-your-frame#2-connect-it-to-wi-fi). On Featherframe Cloud, the third step says to scan the code; if yours asks for an IP address instead, skip it. On a self-hosted server, the third step is the server's address, needed only if the frame doesn't find it by itself. |
+| Three setup steps and **Featherframe-Setup** | Wi-Fi setup is open. See [Set up your frame](Set-up-your-frame#2-connect-it-to-wi-fi). On Featherframe Cloud, the third step says to scan the code. If yours asks for an IP address instead, skip it. |
 | **Connecting**, or **Connecting to Wi-Fi** and **Connecting to server** | The frame is joining Wi-Fi and reaching Featherframe. |
 | **Waiting for the first image** | The frame reached Featherframe, which hasn't drawn its first picture yet. |
-| A six-letter code and a QR code | The frame isn't set up yet, or it was removed from its account. See [Set up your frame](Set-up-your-frame#3-scan-the-code). |
+| A setup code and a QR code | The frame isn't set up yet, or it was removed from its account. See [Set up your frame](Set-up-your-frame#3-scan-the-code). |
 | **No detections yet** | The frame is set up and waiting for the first detection. **Listening since** says when it started. |
 | **Detection source unreachable** | Featherframe can't get detections. Check **Detection source** in your Featherframe webapp. See [Troubleshooting](Troubleshooting#detection-sources). |
 | A line under the picture: **No detections since** a time | Your detector hasn't heard anything for several hours. Check that it's running. |
@@ -46,17 +46,19 @@ If you built your frame, it has a light only if you [added one](Status-LED).
 | A small circle in the bottom corner | The frame hasn't been able to check in for 30 minutes. It keeps the last picture, and the circle goes once it's back. |
 | **Add this frame on the Featherframe webapp** | Self-hosted only: the frame is waiting to be added. See [Add a frame](Add-a-frame#self-hosted). |
 
+On a self-hosted server, the third setup step is the server's address, needed only if the frame doesn't find the server by itself.
+
 ## When the picture changes
 
 The picture changes when your detector hears a species. Most of the day, nothing moves. Featherframe waits on purpose:
 
 - **During quiet hours**, every frame shows the day's collage. Quiet hours are sunset to sunrise unless you [change them](Settings#collage).
-- **A species your detector has never heard before** needs a confident detection or a second one, so a mistaken detection doesn't reach your wall.
+- **A species your detector has never heard before** needs a confident detection or a second one, so a mistaken detection isn't shown.
 - **A species new today** stays up to 90 minutes. Common species don't replace it, but another new one can.
 
 > [!TIP]
 > To show a picture now, open **Tools** under the preview in your Featherframe webapp, then click **Refresh**, or type a species under **Manual override** and click **Show**.
 
-The EE03 changes its picture in about a second. The EE02's color screen takes about 15 seconds, and flashes while it does. That's normal for its six-ink screen.
+A gray frame changes its picture in about a second. A color frame takes about 15 seconds, and flashes while it does. That's normal for its six-ink screen.
 
 To choose what a frame shows, such as the collage all day, see [Settings](Settings#frames).

@@ -1,11 +1,11 @@
-Your Featherframe webapp has two columns.
+Every setting in your Featherframe webapp: each frame's own, then the household settings, which apply to every frame. The webapp has two columns.
 
 - **Left:** a preview of each frame, its tools, and a history of detections.
 - **Right:** your **Frames**, then your **Settings**.
 
 ## Frames
 
-Each screen is one line in the **Frames** list: a kit, a TRMNL, a tablet. Each line shows:
+Each frame is one line in the **Frames** list: a kit, a TRMNL, a tablet. Each line shows:
 
 - A status dot: green (checking in on time), amber (late), red (battery almost empty), or gray (not seen yet, or a tablet with its browser page closed).
 - The frame's name and what it shows.
@@ -20,11 +20,11 @@ Click a frame to change its settings. Each frame shows only the settings it supp
 | **Rotation** | Which way up the frame hangs. |
 | **Power** | **USB** or **Battery**. Kits only. See [Battery](Battery). |
 | **Update interval** | How often the frame checks for a new picture, from 1 minute to 1 day. Kits only. A kit on USB gets new pictures right away, so this shows **Instant**. |
-| **Screen size** | Only for screens that don't report their size. |
+| **Screen size** | Only for frames that don't report their size. |
 | **Advanced** | The mat's size and position, a **Mat guide** line to help you set them, and **Reset to defaults**. Kits only. Both kits start at the 4% inset their mats need. Set it to 0 only on a frame with no mat. |
 | **Details** | Information the frame reports: IP address, firmware, screen, board, and ID. |
 
-When a new screen asks to connect, it appears at the top of the list with **Add** and **Ignore**. Ignored screens move to the bottom of the list.
+When a new frame asks to connect, it appears at the top of the list with **Add** and **Ignore**. Ignored frames move to the bottom of the list.
 
 ## Settings
 
@@ -38,7 +38,7 @@ Your email, the webapp's password (self-hosted only), and automatic firmware upd
 
 BirdWeather, BirdNET-Pi, BirdNET-Go, or a local database (self-hosted only). The dot is green when detections are arriving, amber when nothing has been heard for a while, and red when the source can't be reached or isn't set up yet. See [Detection sources](Detection-sources).
 
-To hide species, open **Blocked species** and enter one name per line. Set the confidence threshold in your detector, not here.
+To hide a species, see [Hide a species](Detection-sources#hide-a-species).
 
 ### Illustrations
 

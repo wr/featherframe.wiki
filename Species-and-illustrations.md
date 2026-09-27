@@ -27,7 +27,3 @@ Every match, with its sources, is also published as open data in [wr/historical-
 ## Species with no illustration
 
 Some species aren't in any book, like the Veery, bats, and cicadas. They get a name card: their name set in type, and the date they were first recorded. With an OpenAI key, Featherframe can generate an [AI illustration](AI-illustrations) instead.
-
-## Download every illustration
-
-`make plates-all` downloads all 435 of Audubon's illustrations (about 2.9 GB). You can run it again safely, and it retries failed downloads. `make plates` downloads only the illustrations Featherframe uses, from every book.

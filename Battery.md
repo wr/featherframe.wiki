@@ -1,12 +1,12 @@
 Featherframe kits run on USB-C power and don't come with a battery. If there's no outlet where you want to hang the frame, you can add your own.
 
-## USB or battery?
+## USB or battery
 
 | | USB | Battery |
 |---|---|---|
 | New pictures | Right away | At the next check-in, from every minute to once a day |
 | Charging | Never | Every few weeks to months |
-| Firmware updates | Anytime | At a check-in, if the battery is above 3.70 V |
+| Firmware updates | Any time | At a check-in, if the battery is above 3.70 V |
 | Cable | Yes | No |
 
 ## Add a battery
@@ -23,7 +23,7 @@ The frame uses the new settings the next time it checks in.
 Estimates for a 2000 mAh battery and about 20 new pictures a day. The screen uses no power to keep showing a picture. Most of the power goes to Wi-Fi.
 
 | Update interval | Battery life |
-|--------------:|-----------:|
+|---|---|
 | 15 minutes | 7–8 weeks |
 | 30 minutes | 11 weeks |
 | 60 minutes | 14 weeks |
@@ -36,7 +36,7 @@ Quiet hours make the battery last longer.
 ## Low battery
 
 - **Below 10%:** the frame shows **Battery low** in your Featherframe webapp.
-- **Below 3.45 V** (3.55 V on the EE02): the frame shows "Battery low, charge me" once, and stops using Wi-Fi until you charge it. The EE02 warns earlier because it needs more power to change the picture.
+- **Below 3.45 V** (3.55 V on the EE02): the frame shows **Battery low, charge me** once, and stops using Wi-Fi until you charge it. The EE02 warns earlier because it needs more power to change the picture.
 - **Below 3.70 V:** the frame doesn't install firmware updates.
 
 ## Accuracy

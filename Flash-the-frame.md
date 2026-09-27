@@ -7,7 +7,7 @@ You install the firmware once over USB. After that, updates install over Wi-Fi.
 
 1. Connect the frame to your computer with a USB-C cable.
 2. Open your Featherframe webapp in Chrome or Edge on a computer.
-3. In the **Frames** section, click **⋯**, then **USB firmware update**.
+3. In the **Frames** list, click **⋯**, then **USB firmware update**.
 4. Choose your kit.
 5. Install it:
    - **Featherframe Cloud:** click **Connect**, and choose your frame's port. Click **Install**, then enter your Wi-Fi details. Once the frame is on Wi-Fi, the dialog adds it to your account. If it says **Not paired over USB**, use **Pair a frame** with the code on the frame's screen.
@@ -19,9 +19,8 @@ You install the firmware once over USB. After that, updates install over Wi-Fi.
 > [!NOTE]
 > On Featherframe Cloud, if the frame already has the latest firmware and Wi-Fi, **Connect** adds it to your account. You don't need to install anything.
 
-On a self-hosted server, the frame then appears at the top of the **Frames** section. If it shows a six-letter code instead, [connect it to your server](#connect-to-your-own-server).
+On a self-hosted server, the frame then appears at the top of the **Frames** list. If it shows a six-letter code instead, [connect it to your server](#connect-to-your-own-server).
 
-Next: [Add the frame](Add-a-frame).
 
 ## Connect to your own server
 
@@ -51,3 +50,5 @@ pio run -e xiao_ee03 -t upload   # EE03 grayscale kit
 pio run -e ee02 -t upload        # EE02 color kit
 pio device monitor               # show the frame's log
 ```
+
+Next: [Add a frame](Add-a-frame).

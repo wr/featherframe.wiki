@@ -10,7 +10,7 @@ An optional LED behind the mat shows what the frame is doing. It needs one addre
 3. Solder the LED's wires:
 
    | LED | U6 pad |
-   | --- | --- |
+   |---|---|
    | **DIN** | 1 |
    | **5V** | 7 or 8 (3.3 V) |
    | **GND** | 4 |

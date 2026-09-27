@@ -9,9 +9,9 @@ Before anything is drawn, a text model plays a naturalist briefing an illustrato
 - The features that tell it apart from similar species.
 - How it carries itself.
 
-It also lists four to six real plants tied to the species: food, host, nest site, or habitat. Each comes with its Latin name, a season, and how it looks at that one stage of its year: leaf shape, growth habit, and whether it carries bud, flower, or fruit. The list leans toward flowering shrubs, vines, brambles, and herbs where that's true, the way Audubon's plates do, instead of filling up with trees.
+It also lists four to six real plants tied to the species: food, host, nest site, or habitat. Each comes with its Latin name, a season, and how it looks at that one stage of its year: leaf shape, growth habit, and whether it carries bud, flower, or fruit. The list leans toward flowering shrubs, vines, brambles, and herbs where that's true, the way Audubon's plates, the sheets of his book, do, instead of filling up with trees.
 
-Last, it says whether the species is a bird. BirdNET also hears katydids, cicadas, and bats. Before the brief, they came back with feathers, because AI can be dumb.
+Last, it says whether the species is a bird. BirdNET also hears katydids, cicadas, and bats. Before the brief, they came back with feathers.
 
 The ornithologist is asked to state only established fact. Its brief is written once per species and kept.
 
@@ -25,7 +25,7 @@ Each illustration draws its own art direction, like rolling dice with weighted s
 - **Plant:** one from the ornithologist's list. A nest or a juvenile gets a plant in its spring or summer stage, so nestlings don't sit in autumn leaves.
 - **Mood:** how full the plant is, how still or dramatic the moment is, whether moss or lichen appears, and whether the figures notice each other.
 
-The odds favor restraint: most illustrations are fresh, spare, and calm. The direction is drawn at random because a fixed instruction gets obeyed every single time. An early prompt asked for a few natural imperfections, and nearly every leaf came back tattered.
+The odds favor restraint: most illustrations are fresh, spare, and calm. The direction is drawn at random because a fixed instruction is obeyed every time. An early prompt asked for a few natural imperfections, and nearly every leaf came back tattered.
 
 **Regenerate** rules out the last illustration's subject, figure count, fullness, support, and plant, so a new illustration looks new.
 

@@ -7,10 +7,10 @@ To identify the birds in your backyard, you need a microphone and a device that 
 
 ## Off the shelf
 
-| | What it is | With Featherframe |
+| | What it is | Works with Featherframe |
 |---|---|---|
-| **[BirdWeather PUC](https://www.birdweather.com/shop-birdweather-puc)** | A weatherproof listening station from Scribe Labs. Two mics, Wi-Fi, BirdNET built in. No computer needed. | Through [BirdWeather](Detection-sources#birdweather) |
-| **[Haikubox](https://haikubox.com)** | A backyard listening box, built with the Cornell BirdNET team. | Not supported |
+| **[BirdWeather PUC](https://www.birdweather.com/shop-birdweather-puc)** | A weatherproof listening station from Scribe Labs. Two mics, Wi-Fi, BirdNET built in. No computer needed. | Yes, through [BirdWeather](Detection-sources#birdweather) |
+| **[Haikubox](https://haikubox.com)** | A backyard listening box, built with the Cornell BirdNET team. | No |
 
 If you don't have a station, you can use any public station on [BirdWeather](https://app.birdweather.com), like one near you.
 
@@ -20,7 +20,7 @@ If you don't have a station, you can use any public station on [BirdWeather](htt
 
 | Computer | BirdNET-Pi | BirdNET-Go |
 |---|---|---|
-| **Raspberry Pi 5** (2 GB+) | Yes | Yes (recommended) |
+| **Raspberry Pi 5** (2 GB or more) | Yes | Yes (recommended) |
 | Raspberry Pi 4B (4 GB) | Yes | Yes |
 | Raspberry Pi 3B+, Zero 2 W | Yes (64-bit Lite OS) | No |
 | Linux PC, NUC, or NAS (Docker) | No | Yes |
@@ -53,4 +53,6 @@ For more, see [BirdNET-Pi's microphone guide](https://github.com/mcguirepr89/Bir
 
 There's no single right build. For examples, see [BirdNET-Pi's discussions](https://github.com/mcguirepr89/BirdNET-Pi/discussions/781).
 
-Next: set up [BirdNET-Pi](https://github.com/Nachtzuster/BirdNET-Pi) or [BirdNET-Go](https://github.com/tphakala/birdnet-go), then follow the [Quickstart](Quickstart).
+Then set up [BirdNET-Pi](https://github.com/Nachtzuster/BirdNET-Pi) or [BirdNET-Go](https://github.com/tphakala/birdnet-go).
+
+Next: [Quickstart](Quickstart).

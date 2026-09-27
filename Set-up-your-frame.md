@@ -1,4 +1,4 @@
-Set up a Featherframe you bought or were given. It takes about five minutes and a phone.
+Set up a frame you bought or were given. It takes about 5 minutes and a phone.
 
 If the frame was a gift, you don't need anything from the person who gave it.
 
@@ -18,13 +18,13 @@ Connect the frame to power. The screen shows three setup steps, and the light br
 2. Tap **Configure WiFi**.
 3. Choose your Wi-Fi network, enter its password, and tap **Save**.
 
-The frame shows **Connecting** (EE02), or **Connecting to Wi-Fi** and then **Connecting to server** (EE03).
+The frame shows **Connecting**, or **Connecting to Wi-Fi** and then **Connecting to server**.
 
 If no page opens, stay on **Featherframe-Setup** and go to `http://192.168.4.1` in your phone's browser.
 
 ## 3. Scan the code
 
-When the frame is online, it shows a six-letter code beside a QR code, and the light breathes amber.
+When the frame is online, it shows a six-letter setup code beside a QR code, and the light breathes amber.
 
 - Scan the QR code with your phone's camera, and open the link.
 - Or go to [cloud.featherframe.app](https://cloud.featherframe.app), enter the code under **Set up a new frame**, and tap **Continue**.
@@ -46,7 +46,7 @@ Your phone is now signed in to your Featherframe webapp, at [cloud.featherframe.
 Two emails arrive:
 
 - **Welcome to Featherframe!**: what your frame shows, and where to change it.
-- **Confirm your email for Featherframe**: click **Confirm email** within 7 days. Then you can sign in on any device.
+- **Confirm your email for Featherframe**: tap **Confirm email** within 7 days. Then you can sign in on any device.
 
 To sign in later, go to [cloud.featherframe.app](https://cloud.featherframe.app) and enter your email. You'll get a sign-in link. There's no password.
 
@@ -54,7 +54,7 @@ To sign in later, go to [cloud.featherframe.app](https://cloud.featherframe.app)
 
 Hang the frame in portrait orientation, near an outlet.
 
-With a BirdWeather station, the first picture appears within about a minute. With your own detector, it appears once you've [connected it](Detection-sources). The EE02's color screen takes about 15 seconds to change a picture, and flashes while it does.
+With a BirdWeather station, the first picture appears within about a minute. With your own detector, it appears once you've [connected it](Detection-sources). A color frame takes about 15 seconds to change a picture, and flashes while it does.
 
 If something doesn't work, see [Troubleshooting](Troubleshooting). To add another frame to your account, see [Add a frame](Add-a-frame).
 

@@ -1,4 +1,4 @@
-Featherframe shows the species your detector hears. Choose your detector in the Featherframe webapp under **Detection source**, then follow its steps below.
+Featherframe shows the species your detector hears. Choose your detector in your Featherframe webapp under **Detection source**, then follow its steps below.
 
 > [!NOTE]
 > Featherframe only reads your detections. It never changes your detector's settings or data.
@@ -22,8 +22,8 @@ Featherframe checks your BirdWeather station for new detections.
 
 BirdNET-Pi sends each detection to Featherframe as a notification.
 
-1. In the Featherframe webapp, set **Source** to **BirdNET-Pi**. It shows an Apprise URL and a notification body, each with a copy button.
-2. In BirdNET-Pi, go to **Tools → Settings → Notifications**.
+1. In your Featherframe webapp, set **Source** to **BirdNET-Pi**. It shows an Apprise URL and a notification body, each with a copy button.
+2. In BirdNET-Pi, go to **Tools** → **Settings** → **Notifications**.
 3. Paste the Apprise URL.
 4. Set the notification body to the body from the Featherframe webapp, exactly as shown.
 5. Save in BirdNET-Pi, then click **Save** in the Featherframe webapp.
@@ -39,8 +39,8 @@ BirdNET-Go sends each detection to Featherframe through a webhook.
 > [!NOTE]
 > You need a BirdNET-Go release from October 2025 or later. If **Rules** asks you to update your database, update it first from BirdNET-Go's **System** page.
 
-1. In the Featherframe webapp, set **Source** to **BirdNET-Go**, then click **Save**. It shows a webhook URL with a copy button.
-2. In BirdNET-Go, go to **Settings → Notifications → Channels** and tick **Enable Push Notifications**.
+1. In your Featherframe webapp, set **Source** to **BirdNET-Go**, then click **Save**. It shows a webhook URL with a copy button.
+2. In BirdNET-Go, go to **Settings** → **Notifications** → **Channels** and turn on **Enable Push Notifications**.
 3. Click **Add Provider** and fill it in:
    - **Service:** Webhook
    - **Webhook URL:** the URL from the Featherframe webapp
@@ -50,7 +50,7 @@ BirdNET-Go sends each detection to Featherframe through a webhook.
    - **Notification Types:** Bird detections only
 
    Click **Save Provider**.
-4. In the Featherframe webapp, open **Setup instructions**, and click **Rule file** in step 3 to download it. In BirdNET-Go, open the **Rules** tab, click **Import**, and choose the downloaded file.
+4. In your Featherframe webapp, open **Setup instructions**, and click **Rule file** in step 3 to download it. In BirdNET-Go, open the **Rules** tab, click **Import**, and choose the downloaded file.
 
    To create the rule yourself instead, click **New Rule**:
    - **Name:** Featherframe
@@ -66,8 +66,7 @@ BirdNET-Go sends each detection to Featherframe through a webhook.
 
 To check the connection, click **Test Provider** on the **Channels** tab. Reload the Featherframe webapp: it shows **Test received**, and then how many detections have arrived.
 
-
-As with BirdNET-Pi, the refresh button next to the URL makes a new one. Paste it into BirdNET-Go afterwards.
+As with BirdNET-Pi, the refresh button next to the URL makes a new one. Paste it into BirdNET-Go afterward.
 
 ## Local database
 
@@ -79,7 +78,7 @@ When Featherframe runs on the same device as BirdNET-Pi, it can read BirdNET-Pi'
 
 ## Hide a species
 
-Open **Blocked species** under **Detection source**, and enter one common or Latin name per line.
+In your Featherframe webapp, open **Blocked species** under **Detection source**, and enter one common or Latin name per line.
 
 Set the confidence threshold in your detector, not in Featherframe.
 

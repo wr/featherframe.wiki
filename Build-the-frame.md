@@ -1,10 +1,10 @@
+Put a kit in a photo frame, and connect it to power.
+
 ## Parts
 
-- A compatible e-ink panel
-   - **[Seeed XIAO ePaper DIY Kit EE03](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-EE03-for-10-3-Monochrome-ePaper-Display.html?sensecap_affiliate=aVzGKGh)**: a 10.3" grayscale screen with very fast refresh times.
-   - **[Seeed XIAO ePaper DIY Kit EE02](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-EE02-for-13-3-Spectratm-6-E-Ink.html?sensecap_affiliate=aVzGKGh)**: a 13.3" Spectra 6 screen. Beautiful, but takes about 15 seconds to refresh.
-- **[A photo frame](https://amzn.to/3V1nJFo)**: I really like this one from Homeforia.
-- **A USB-C power supply** to power the frame. You can also add a [battery](Battery).
+- An EE03 or EE02 kit. See [Kits and screens](Hardware-frames) to choose.
+- A photo frame deep enough for the driver board. See [The frame](Hardware-frames#the-frame).
+- A USB-C cable and power adapter. You can also add a [battery](Battery).
 
 ## Assemble
 
@@ -16,7 +16,7 @@
 
 ## Buttons
 
-The XIAO board has a USB-C port for power and [USB firmware flashing](Flash-the-frame), four buttons, and a power switch that matters only on [battery](Battery). What each button does is on [Your frame](Your-frame#buttons).
+The XIAO board has a USB-C port for power and [installing the firmware](Flash-the-frame), four buttons, and a power switch that matters only on [battery](Battery). What each button does is on [Your frame](Your-frame#buttons).
 
 ## Status LED (optional)
 
