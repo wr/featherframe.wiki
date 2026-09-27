@@ -13,14 +13,14 @@ Featherframe's firmware runs on two kits from Seeed Studio. Each is an e-paper s
 | Screen | 10.3" | 13.3" |
 | Pixels | 1404 × 1872 | 1200 × 1600 |
 | Tones | 16 shades of gray | Six inks: black, white, red, yellow, blue, green |
-| Picture change | About 2 seconds | About 30 seconds, with a lot of flashing |
+| Picture change | About 1 second | About 15 seconds, with a lot of flashing |
 | Looks like | A crisp engraving | A hand-colored print |
 | Shows by default | Each new species | The day's collage |
 | Best for | Most people | A big color print you don't mind changing slowly |
 
 Both are portrait, 3:4, and look like paper: no glow, readable in sunlight, and no power used to keep a picture up.
 
-The EE03 changes quickly and quietly, so it keeps up with every new species. The EE02's 30-second change is slow enough that it's better on the collage, which changes a few times a day.
+The EE03 changes quickly and quietly, so it keeps up with every new species. The EE02's 15-second change is slow enough that it's better on the collage, which changes a few times a day.
 
 ## The frame
 

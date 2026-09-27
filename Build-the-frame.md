@@ -2,7 +2,7 @@
 
 - A compatible e-ink panel
    - **[Seeed XIAO ePaper DIY Kit EE03](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-EE03-for-10-3-Monochrome-ePaper-Display.html?sensecap_affiliate=aVzGKGh)**: a 10.3" grayscale screen with very fast refresh times.
-   - **[Seeed XIAO ePaper DIY Kit EE02](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-EE02-for-13-3-Spectratm-6-E-Ink.html?sensecap_affiliate=aVzGKGh)**: a 13.3" Spectra 6 screen. Beautiful, but takes about 25 seconds to refresh.
+   - **[Seeed XIAO ePaper DIY Kit EE02](https://www.seeedstudio.com/XIAO-ePaper-DIY-Kit-EE02-for-13-3-Spectratm-6-E-Ink.html?sensecap_affiliate=aVzGKGh)**: a 13.3" Spectra 6 screen. Beautiful, but takes about 15 seconds to refresh.
 - **[A photo frame](https://amzn.to/3V1nJFo)**: I really like this one from Homeforia.
 - **A USB-C power supply** to power the frame. You can also power it from a [battery](Battery).
 
