@@ -4,7 +4,7 @@ You can use Featherframe Cloud, install it on your BirdNET device, or run it in 
 
 ## Featherframe Cloud
 
-Featherframe Cloud runs the server for you, at [cloud.featherframe.app](https://cloud.featherframe.app). A ready-made frame is set up on it from your phone: see [Set up your frame](Set-up-your-frame). For a frame you built, join the waitlist at [featherframe.app](https://featherframe.app), and you'll get an invitation by email. Then [flash](Flash-the-frame) and [add](Add-a-frame) your frame.
+Featherframe Cloud runs the server for you, at [cloud.featherframe.app](https://cloud.featherframe.app). A ready-made frame is set up on it from your phone: see [Set up your frame](Set-up-your-frame). For a frame you built, join the waitlist at [featherframe.app](https://featherframe.app), and confirm your address from the email it sends. You'll get an invitation by email. Then [flash](Flash-the-frame) and [add](Add-a-frame) your frame.
 
 ## On your BirdNET device
 
@@ -38,6 +38,7 @@ You can install the Featherframe webapp alongside [BirdNET-Pi](https://github.co
 | `--port 9000` | Uses port 9000 instead of 8181. |
 | `--skip-plates` | Doesn't download the illustrations. Run `./install.sh` again later to download them. |
 | `--all-plates` | Downloads all 435 of Audubon's illustrations (about 2.9 GB), not only the ones Featherframe uses. |
+| `--source birdnet-go` | Sets the detection source: `birdnet-pi` (the default) or `birdnet-go`. Only on the run that has it: later runs keep what the webapp set. |
 | `--no-service` | Doesn't start Featherframe automatically. |
 | `--check` | Lists what the installer would change, and changes nothing. |
 
@@ -101,7 +102,7 @@ The container uses host networking, so frames on your network find the server wi
 If you can't use host networking, for example on Docker Desktop:
 
 1. In `docker-compose.yml`, delete `network_mode: host`, and uncomment `ports` and `FEATHERFRAME_NO_MDNS`.
-2. When you set up each frame's Wi-Fi, enter `http://<your server>:8181` as its server address.
+2. Enter `http://<your server>:8181` as each frame's server address. See [Connect to your own server](Flash-the-frame#connect-to-your-own-server).
 
 ### Update
 

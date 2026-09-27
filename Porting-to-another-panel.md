@@ -5,7 +5,7 @@ Each frame reports its screen's size, color format, and supported rotations when
    - `PANEL_W` and `PANEL_H`: the size in the orientation it hangs.
    - `FF_PANEL_ID` and `FF_BOARD_ID`
    - `FF_PANEL_ROTATIONS` and `FF_BAKED_ROTATION`
-3. Set `custom_bake` to your screen's size, and `FF_SCREENS_HEADER` to its `--out` path. The build then renders the startup, setup, and error screens at your screen's size.
+3. Set `custom_bake` to `--size WxH --format gray16 --rotation N --name <name> --out src/<name>.h` (`--format spectra6` for a color screen), and `FF_SCREENS_HEADER` to `<name>.h`. The build then renders the startup, setup, and error screens at your screen's size. It uses the server's Python: run `make venv` first, or set `FF_BAKE_PYTHON`.
 4. In `firmware/lib/driver/driver.h`, choose your screen's Seeed_GFX setup. If you use a different driver library, replace `fullPaint()` in `firmware/src/main.cpp`.
 
 > [!NOTE]

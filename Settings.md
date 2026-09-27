@@ -50,7 +50,7 @@ To hide species, open **Blocked species** and enter one name per line. Set the c
 - How often it's rebuilt during the day.
 - The most species it shows. Leave blank for no limit.
 - **Quiet hours**: sunset to sunrise, or times you choose, such as 10:00 PM → 6:00 AM. During quiet hours, every frame shows the day's collage.
-- Whether to generate it with AI.
+- Whether to generate it with AI, and its **Tree branch**: **Seasonal**, **Daily weather**, or **Bare**.
 
 ### AI image generation
 

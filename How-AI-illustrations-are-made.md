@@ -56,8 +56,8 @@ If the image can't be generated, the species gets its name card.
 
 ## AI collages
 
-An AI collage follows Audubon's late composite plates, where several species share one sheet. The prompt lists the day's species, most-heard first, each with the first line of its brief. Every species gets its own place on one bare branch, drawn to true relative scale: a crow dwarfs a wren. The most-heard species gets the most prominent place, and each figure is numbered to match the key under the collage. With seven or more species, the branch divides to fill the whole sheet.
+An AI collage follows Audubon's late composite plates, where several species share one sheet. The prompt lists the day's species, most-heard first, each with the first line of its brief. Every species gets its own place on one branch, set in the season of the collage's date, or in the day's weather (**Tree branch** under **Collage**; **Bare** keeps it bare), drawn to true relative scale: a crow dwarfs a wren. The most-heard species gets the most prominent place, and each figure is numbered to match the key under the collage. With seven or more species, the branch divides to fill the whole sheet.
 
-Its references are three of Audubon's own composite plates, such as five woodpecker species on one dead tree.
+Its references are three of Audubon's own composite plates, such as five warblers up one sparse spray.
 
 For costs, providers, and privacy, see [AI illustrations](AI-illustrations).

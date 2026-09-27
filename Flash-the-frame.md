@@ -6,24 +6,36 @@ You install the firmware once over USB. After that, updates install over Wi-Fi.
 ## Install the firmware
 
 1. Connect the frame to your computer with a USB-C cable.
-2. Open your Featherframe webapp in Chrome or Edge.
-3. In the **Frames** section, click **⋯**, then **USB firmware update**. If your server is on your BirdNET device, this opens the installer at [wr.github.io/featherframe](https://wr.github.io/featherframe/).
-4. Click **Connect**, and choose your frame.
-5. Choose your kit, and click **Install**. To keep the frame's Wi-Fi settings, leave **Erase** off.
-6. Enter your Wi-Fi details.
-
-> [!NOTE]
-> On Featherframe Cloud, if the frame already has the latest firmware and Wi-Fi, step 4 adds it to your account. You don't need to install anything.
-
-Next: [Add the frame](Add-a-frame).
-
-## Update the firmware
-
-- **One frame:** click the frame in the **Frames** list, then click **Update**.
-- **Every frame, automatically:** go to **Settings** → **General** and turn on automatic updates.
+2. Open your Featherframe webapp in Chrome or Edge on a computer.
+3. In the **Frames** section, click **⋯**, then **USB firmware update**.
+4. Choose your kit.
+5. Install it:
+   - **Featherframe Cloud:** click **Connect**, and choose your frame's port. Click **Install**, then enter your Wi-Fi details. Once the frame is on Wi-Fi, the dialog adds it to your account. If it says **Not paired over USB**, use **Pair a frame** with the code on the frame's screen.
+   - **Self-hosted:** your webapp can't use USB, because it isn't a secure (https) page. Click **Open the flasher**. The installer opens at [wr.github.io/featherframe/flash](https://wr.github.io/featherframe/flash/) with your kit chosen. Click **Connect**, choose your frame's port, click **Install**, then enter your Wi-Fi details.
 
 > [!CAUTION]
 > **Erase device** removes the frame's saved settings, including Wi-Fi. Leave it off unless you want to reset the frame to factory defaults.
+
+> [!NOTE]
+> On Featherframe Cloud, if the frame already has the latest firmware and Wi-Fi, **Connect** adds it to your account. You don't need to install anything.
+
+On a self-hosted server, the frame then appears at the top of the **Frames** section. If it shows a six-letter code instead, [connect it to your server](#connect-to-your-own-server).
+
+Next: [Add the frame](Add-a-frame).
+
+## Connect to your own server
+
+Firmware from the installer can start on Featherframe Cloud, and then shows a six-letter code. To use your own server instead:
+
+1. Hold **KEY2** for 3 seconds. The frame opens **Featherframe-Setup**.
+2. On your phone, join **Featherframe-Setup**, and tap **Configure WiFi**.
+3. Under **Server URL**, enter your server's address with `http://` and the port, for example `http://birdnet.local:8181`.
+4. Check your Wi-Fi details, and tap **Save**.
+
+## Update the firmware
+
+- **One frame:** click the frame in the **Frames** list, click **Update available…**, then click **Update**.
+- **Every frame, automatically:** go to **Settings** → **General** and turn on automatic updates.
 
 ## Change Wi-Fi
 
@@ -35,7 +47,7 @@ Install [PlatformIO](https://platformio.org/), connect the frame by USB, and run
 
 ```bash
 cd firmware
-pio run -t upload           # EE03 grayscale kit
-pio run -e ee02 -t upload   # EE02 color kit
-pio device monitor          # show the frame's log
+pio run -e xiao_ee03 -t upload   # EE03 grayscale kit
+pio run -e ee02 -t upload        # EE02 color kit
+pio device monitor               # show the frame's log
 ```

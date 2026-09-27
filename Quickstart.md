@@ -12,7 +12,7 @@ If you have a ready-made frame, see [Set up your frame](Set-up-your-frame) inste
 
 Choose one. See [Install the server](Install-the-server).
 
-**Featherframe Cloud:** join the waitlist at [featherframe.app](https://featherframe.app). You'll get an invitation by email.
+**Featherframe Cloud:** join the waitlist at [featherframe.app](https://featherframe.app), and confirm your address from the email it sends. You'll get an invitation by email.
 
 **On your BirdNET device:**
 
@@ -47,14 +47,15 @@ The Featherframe webapp shows how many detections have arrived.
 ## 3. Install the firmware
 
 1. Connect the frame to your computer with a USB-C cable.
-2. In the **Frames** section, click **⋯**, then **USB firmware update**.
-3. Click **Connect**, and choose your frame.
-4. Click **Install**, then enter your Wi-Fi details.
+2. In your Featherframe webapp, in Chrome or Edge, click **⋯** in the **Frames** section, then **USB firmware update**.
+3. Choose your kit. On a self-hosted server, click **Open the flasher**.
+4. Click **Connect**, and choose your frame's port.
+5. Click **Install**, then enter your Wi-Fi details.
 
 ## 4. Add the frame
 
 - **Featherframe Cloud:** the frame shows a six-letter code. In the **Frames** section, click **⋯**, then **Pair a frame**, and enter the code.
-- **Self-hosted:** click **Add** next to the new frame at the top of the **Frames** section.
+- **Self-hosted:** click **Add** next to the new frame at the top of the **Frames** section. If the frame shows a six-letter code instead, [connect it to your server](Flash-the-frame#connect-to-your-own-server).
 
 See [Add a frame](Add-a-frame).
 

@@ -4,7 +4,7 @@ Featherframe kits run on USB-C power and don't come with a battery. If there's n
 
 | | USB | Battery |
 |---|---|---|
-| New pictures | Right away | At the next check-in, from every 15 minutes to once a day |
+| New pictures | Right away | At the next check-in, from every minute to once a day |
 | Charging | Never | Every few weeks to months |
 | Firmware updates | Anytime | At a check-in, if the battery is above 3.70 V |
 | Cable | Yes | No |

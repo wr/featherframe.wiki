@@ -119,9 +119,9 @@ For a frame you built: the USB installer's **Erase** option clears everything th
 
 ### The frame doesn't find your server
 
-1. Open `http://<your-server>/api/status` and find `mdns.advertised`.
-2. If it's `false`, the server can't announce itself on your network. Run `./install.sh` again.
-3. If your network blocks this kind of announcement, enter the server's address in the frame: see [Change Wi-Fi](#change-wi-fi), and enter it under **Server URL** with `http://` and the port, for example `http://birdnet.local:8181`.
+- If the frame shows a six-letter code, it's looking for Featherframe Cloud. [Connect it to your server](Flash-the-frame#connect-to-your-own-server).
+- Otherwise, open `http://<your-server>/api/status` and find `mdns.advertised`. If it's `false`, the server can't announce itself on your network. Run `./install.sh` again.
+- If your network blocks this kind of announcement, enter the server's address in the frame. See [Connect to your own server](Flash-the-frame#connect-to-your-own-server).
 
 ### The frame shows pictures from a different server
 

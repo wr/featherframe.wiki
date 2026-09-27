@@ -50,7 +50,7 @@ If you built your frame, it has a light only if you [added one](Status-LED).
 The picture changes when your detector hears a species. Most of the day, nothing moves. Featherframe waits on purpose:
 
 - **During quiet hours**, every frame shows the day's collage. Quiet hours are sunset to sunrise unless you [change them](Settings#collage).
-- **A species heard for the first time today** needs a confident detection or a second one, so a mistaken detection doesn't reach your wall.
+- **A species your detector has never heard before** needs a confident detection or a second one, so a mistaken detection doesn't reach your wall.
 - **A species new today** stays up to 90 minutes. Common species don't replace it, but another new one can.
 
 > [!TIP]
