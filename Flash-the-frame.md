@@ -26,7 +26,7 @@ On a self-hosted server, the frame then appears at the top of the **Frames** lis
 
 Firmware from the installer can start on Featherframe Cloud, and then shows a six-letter code. To use your own server instead:
 
-1. Hold **KEY2** for 3 seconds. The frame opens **Featherframe-Setup**.
+1. Hold **KEY3** for 3 seconds. The frame opens **Featherframe-Setup**.
 2. On your phone, join **Featherframe-Setup**, and tap **Configure WiFi**.
 3. Under **Server URL (optional)**, enter your server's address with `http://` and the port, for example `http://birdnet.local:8181`.
 4. Check your Wi-Fi details, and tap **Save**.
@@ -38,7 +38,7 @@ Firmware from the installer can start on Featherframe Cloud, and then shows a si
 
 ## Change Wi-Fi
 
-Hold **KEY2** for 3 seconds, and join **Featherframe-Setup** on your phone. See [Change Wi-Fi](Troubleshooting#change-wi-fi).
+Hold **KEY3** for 3 seconds, and join **Featherframe-Setup** on your phone. See [Change Wi-Fi](Troubleshooting#change-wi-fi).
 
 ## Build it yourself
 

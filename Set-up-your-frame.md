@@ -18,6 +18,8 @@ Connect the frame to power. The screen shows three setup steps, and the light br
 2. Tap **Configure WiFi**.
 3. Choose your Wi-Fi network, enter its password, and tap **Save**.
 
+On Android, if your phone asks whether to stay connected to a network without internet, choose to stay connected.
+
 The frame shows **Connecting**, or **Connecting to Wi-Fi** and then **Connecting to server**.
 
 If no page opens, stay on **Featherframe-Setup** and go to `http://192.168.4.1` in your phone's browser.
@@ -35,7 +37,7 @@ The code works for a day, and the frame says when it expires. If it expires, the
 
 1. Enter your email address. You'll use it to sign in to your Featherframe webapp.
 2. Under **Detection source**, choose where the frame's species come from:
-   - **A BirdWeather station near me:** no equipment needed. Choose a station from the list. To look somewhere else, type a ZIP code or town and tap **Find**, or tap **Use my location**.
+   - **A BirdWeather station near me:** no equipment needed. Choose a station near where the frame will hang. To look somewhere else, type a ZIP code or town and tap **Find**, or tap **Use my location**. If no station is near you, type a larger town nearby and choose the closest one.
    - **My BirdNET-Pi** or **My BirdNET-Go:** your own detector. You'll connect it after setup. See [Detection sources](Detection-sources).
 3. Tap **Set up frame**.
 
@@ -46,7 +48,7 @@ Your phone is now signed in to your Featherframe webapp, at [cloud.featherframe.
 Two emails arrive:
 
 - **Welcome to Featherframe!**: what your frame shows, and where to change it.
-- **Confirm your email for Featherframe**: tap **Confirm email** within 7 days. Then you can sign in on any device.
+- **Confirm your email for Featherframe**: tap **Confirm email** within 7 days, to confirm the address is yours.
 
 To sign in later, go to [cloud.featherframe.app](https://cloud.featherframe.app) and enter your email. You'll get a sign-in link. There's no password.
 

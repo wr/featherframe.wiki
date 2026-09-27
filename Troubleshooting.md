@@ -16,7 +16,8 @@ What to do when something isn't working. [Your frame](Your-frame) explains each 
 ### The frame can't join your Wi-Fi
 
 - The frame needs 2.4 GHz Wi-Fi. If your router is 5 GHz only, turn on 2.4 GHz in its settings.
-- Check the password: hold **KEY2** for 3 seconds, join **Featherframe-Setup**, and enter it again.
+- Check the password: hold **KEY3** for 3 seconds, join **Featherframe-Setup**, and enter it again.
+- Networks that ask for a username as well as a password, like eduroam at many universities, don't work. Use your phone's hotspot, or a network that needs only a password.
 - If you have a new router or moved, see [Change Wi-Fi](#change-wi-fi).
 
 ### Can't reach server
@@ -24,7 +25,7 @@ What to do when something isn't working. [Your frame](Your-frame) explains each 
 The frame is on Wi-Fi but can't reach Featherframe. It keeps trying by itself.
 
 - Check that other devices on the same Wi-Fi can reach the internet.
-- Networks that need a sign-in page, like some offices and hotels, don't work.
+- Networks that need a sign-in page, like some offices, hotels, and dorms, don't work. Use your phone's hotspot instead.
 
 ### The code expired
 
@@ -52,6 +53,13 @@ Your phone stays signed in for 30 days after setup. Before then:
 
 After 30 days, email [help@featherframe.app](mailto:help@featherframe.app).
 
+### The frame was set up by the person who gave it
+
+If the frame shows pictures but you can't sign in, it's in the giver's account. Ask them to do one of these in their Featherframe webapp:
+
+- Go to **Settings** → **General**, and change **Email** to yours. Do this only if it's their only frame: everything in the account moves to you.
+- Or click the frame in the **Frames** list, then **Remove**. The frame shows a setup code. Then start at [Scan the code](Set-up-your-frame#3-scan-the-code).
+
 ### The confirmation link expired
 
 The link in **Confirm your email for Featherframe** works for 7 days. Sign in, then click **Resend** in the notice at the top of your Featherframe webapp.
@@ -66,6 +74,10 @@ To check your detection source, click **Test connection** in your Featherframe w
 
 - Check the station ID. You can paste your station's page URL instead, like `https://app.birdweather.com/stations/12345`. Find it by opening your station on [app.birdweather.com](https://app.birdweather.com).
 - On a self-hosted server, its device must be connected to the internet.
+
+**No station near you**
+
+In your Featherframe webapp, go to **Detection source**, and paste the URL of the nearest station on the [BirdWeather map](https://app.birdweather.com). Any station shows real detections, just not your neighborhood's.
 
 ### BirdNET-Pi
 
@@ -96,7 +108,7 @@ BirdNET-Go sends each detection to Featherframe. The Featherframe webapp shows h
 
 ### Change Wi-Fi
 
-1. Hold **KEY2** for 3 seconds. The frame opens **Featherframe-Setup**, and the light breathes blue.
+1. Hold **KEY3** for 3 seconds. The frame opens **Featherframe-Setup**, and the light breathes blue.
 2. On your phone, join **Featherframe-Setup**.
 3. Tap **Configure WiFi**, then enter the new network's name and password. Leave **Server URL (optional)** as it is.
 4. Tap **Save**.
@@ -109,7 +121,7 @@ In your Featherframe webapp, click the frame in the **Frames** list, then click 
 
 ### Forget Wi-Fi
 
-Hold **KEY2** while you plug the frame in. It forgets its Wi-Fi and opens **Featherframe-Setup**. It stays in your account.
+Hold **KEY3** while you plug the frame in. It forgets its Wi-Fi and opens **Featherframe-Setup**. It stays in your account.
 
 ### Reset everything
 

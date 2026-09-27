@@ -1,4 +1,4 @@
-Featherframe kits run on USB-C power and don't come with a battery. If there's no outlet where you want to hang the frame, you can add your own.
+Featherframe kits run on USB-C power and don't come with a battery. If there's no outlet where you want to hang the frame, a flat USB-C cable in a cord cover along the wall is the simplest answer. Or you can add your own battery.
 
 ## USB or battery
 
