@@ -18,7 +18,7 @@ Connect the frame to power. The screen shows three setup steps, and the light br
 2. Tap **Configure WiFi**.
 3. Choose your Wi-Fi network, enter its password, and tap **Save**.
 
-The frame shows **Connecting**. The screen's third step is for a self-hosted server: skip it.
+The frame shows **Connecting**.
 
 If no page opens, stay on **Featherframe-Setup** and go to `http://192.168.4.1` in your phone's browser.
 
