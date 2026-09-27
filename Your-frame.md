@@ -20,7 +20,11 @@ A small light behind the mat says what the frame is doing. It's dark while the f
 | Color | Meaning |
 |---|---|
 | White, breathing | Starting up or restarting. |
-| Blue, breathing | Wi-Fi setup is open. Join **Featherframe-Setup** on your phone. |
+| Blue, breathing slowly | Wi-Fi setup is open. Join **Featherframe-Setup** on your phone. |
+| Blue, steady | Your phone is on **Featherframe-Setup**. Choose a network. |
+| Blue, pulsing quickly | Joining the network you chose. |
+| Red, two pulses | Couldn't join that network. Check the password and try again. |
+| Green, breathing | On Wi-Fi, getting its picture. |
 | Amber, breathing | Showing its setup code. On a self-hosted server: waiting to be added. |
 | Purple, fast breathing | Installing a firmware update. |
 | Red, blinking | Can't join Wi-Fi. |

@@ -20,7 +20,7 @@ Connect the frame to power. The screen shows three setup steps, and the light br
 
 On Android, if your phone asks whether to stay connected to a network without internet, choose to stay connected.
 
-The frame shows **Connecting**, or **Connecting to Wi-Fi** and then **Connecting to server**.
+The frame shows **Connecting**, or **Connecting to Wi-Fi** and then **Connecting to server**. The light pulses blue while the frame joins your network, then breathes green. If it pulses red twice instead, the frame couldn't join: check the password and tap **Save** again.
 
 If no page opens, stay on **Featherframe-Setup** and go to `http://192.168.4.1` in your phone's browser.
 
