@@ -55,11 +55,10 @@ On a self-hosted server, the third setup step is the server's address. Enter it 
 
 ## When the picture changes
 
-The picture changes when your detector hears a species. Most of the day, nothing moves. Featherframe waits on purpose:
+The picture changes each time your detector hears a species. It waits in two cases:
 
 - **During quiet hours**, every frame shows the day's collage. Quiet hours are sunset to sunrise unless you [change them](Settings#collage).
 - **A species your detector has never heard before** needs a confident detection or a second one, so a mistaken detection isn't shown.
-- **A species new today** stays up to 90 minutes. Common species don't replace it, but another new one can.
 
 > [!TIP]
 > To show a picture now, open **Tools** under the preview in your Featherframe webapp, then click **Refresh**, or type a species under **Manual override** and click **Show**.
