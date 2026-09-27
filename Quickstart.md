@@ -1,4 +1,6 @@
-The fastest way from nothing to a picture on your wall. Each step links to its full page.
+The fastest way to build a Featherframe, from nothing to a picture on your wall. Each step links to its full page.
+
+If you have a ready-made frame, see [Set up your frame](Set-up-your-frame) instead.
 
 ## You need
 
@@ -10,7 +12,7 @@ The fastest way from nothing to a picture on your wall. Each step links to its f
 
 Choose one. See [Install the server](Install-the-server).
 
-**Hosted:** join the waitlist at [featherframe.app](https://featherframe.app). You'll get an invitation by email.
+**Featherframe Cloud:** join the waitlist at [featherframe.app](https://featherframe.app). You'll get an invitation by email.
 
 **On your BirdNET device:**
 
@@ -49,12 +51,10 @@ The Featherframe webapp shows how many detections have arrived.
 3. Click **Connect**, and choose your frame.
 4. Click **Install**, then enter your Wi-Fi details.
 
-Frames from [Wells Workshop](https://shop.wells.ee) come with the firmware installed. See [Flash the frame](Flash-the-frame) to set their Wi-Fi.
-
 ## 4. Add the frame
 
-- **Hosted:** the frame shows a six-letter code. In the **Frames** section, click **⋯**, then **Pair a frame**, and enter the code.
-- **On your own server:** click **Add** next to the new frame at the top of the **Frames** section.
+- **Featherframe Cloud:** the frame shows a six-letter code. In the **Frames** section, click **⋯**, then **Pair a frame**, and enter the code.
+- **Self-hosted:** click **Add** next to the new frame at the top of the **Frames** section.
 
 See [Add a frame](Add-a-frame).
 

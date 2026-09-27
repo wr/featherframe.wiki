@@ -1,7 +1,7 @@
 You install the firmware once over USB. After that, updates install over Wi-Fi.
 
 > [!TIP]
-> Frames bought from [Wells Workshop](https://shop.wells.ee) come pre-flashed. Skip to [Change Wi-Fi](#change-wi-fi).
+> Ready-made frames come with the firmware installed. See [Set up your frame](Set-up-your-frame).
 
 ## Install the firmware
 
@@ -13,7 +13,7 @@ You install the firmware once over USB. After that, updates install over Wi-Fi.
 6. Enter your Wi-Fi details.
 
 > [!NOTE]
-> On hosted, if the frame already has the latest firmware and Wi-Fi, step 4 adds it to your account. You don't need to install anything.
+> On Featherframe Cloud, if the frame already has the latest firmware and Wi-Fi, step 4 adds it to your account. You don't need to install anything.
 
 Next: [Add the frame](Add-a-frame).
 
@@ -27,13 +27,7 @@ Next: [Add the frame](Add-a-frame).
 
 ## Change Wi-Fi
 
-1. Hold **KEY2** for 3 seconds. The frame creates a Wi-Fi network named **Featherframe-Setup**.
-2. Connect your phone to **Featherframe-Setup**.
-3. Choose your Wi-Fi network and enter its password.
-4. Leave the server address blank. The frame finds your server on its own.
-
-> [!TIP]
-> Enter a server address only if your frame can't find the server. Include `http://` and the port, for example `http://birdnet.local:8181`.
+Hold **KEY2** for 3 seconds, and join **Featherframe-Setup** on your phone. See [Change Wi-Fi](Troubleshooting#change-wi-fi).
 
 ## Build it yourself
 

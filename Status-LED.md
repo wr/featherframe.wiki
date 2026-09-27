@@ -20,17 +20,7 @@ An optional LED behind the mat shows what the frame is doing. It needs one addre
 
 ## Colors
 
-The LED is dark while the frame shows pictures normally.
-
-| Color | Meaning |
-| --- | --- |
-| White, breathing | Starting up or restarting |
-| Blue, breathing | Wi-Fi setup is open |
-| Amber, breathing | Waiting to be added in your Featherframe webapp |
-| Purple, fast breathing | Installing a firmware update |
-| Red, blinking | Can't join Wi-Fi |
-| Orange, blinking | On Wi-Fi, but can't reach the server |
-| Green for 3 seconds | Connected |
+What each color means is on [Your frame](Your-frame#the-light).
 
 > [!NOTE]
 > On battery, the LED stays dark between check-ins. The LED draws about 1 mA even when dark, which shortens battery life a little.

@@ -2,7 +2,7 @@ To identify the birds in your backyard, you need a microphone and a device that 
 
 ## Recommended
 
-- **Easiest:** buy a [BirdWeather PUC](https://www.birdweather.com/shop-birdweather-puc). Plug it in outside, and use the [hosted](Install-the-server#hosted) Featherframe server.
+- **Easiest:** buy a [BirdWeather PUC](https://www.birdweather.com/shop-birdweather-puc). Plug it in outside, and use [Featherframe Cloud](Install-the-server#featherframe-cloud).
 - **DIY:** a Raspberry Pi 5, a USB microphone, and [BirdNET-Go](https://github.com/tphakala/birdnet-go). Run Featherframe on the same Pi.
 
 ## Off the shelf

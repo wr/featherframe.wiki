@@ -1,6 +1,9 @@
 Tablets, TRMNLs, and e-readers can show individual detections or the collage. Each one appears in the **Frames** list, and you must [add it](Add-a-frame) before it shows anything.
 
-In the examples below, replace `<your-server>` with your Featherframe webapp's address, for example `birdnet.local:8181`.
+In the examples below, replace `http://<your-server>` with your Featherframe webapp's address:
+
+- **Featherframe Cloud:** `https://cloud.featherframe.app`. Each screen shows a code until you add it with **Pair a frame**. See [Add a frame](Add-a-frame#featherframe-cloud).
+- **Self-hosted:** for example `http://birdnet.local:8181`.
 
 ## iPad or Android tablet
 
@@ -38,6 +41,8 @@ A TRMNL checks for a new picture every 15 minutes, and every hour during quiet h
 
 ## Any other screen
 
+Self-hosted only.
+
 Any device that can show an image from a URL can show the picture:
 
 ```
@@ -52,6 +57,8 @@ http://<your-server>/api/view.png?w=1072&h=1448&format=gray256
 A landscape screen shows the picture rotated, so you can hang it in portrait.
 
 ## Command line
+
+Self-hosted only.
 
 You can change any frame's settings with `curl`:
 

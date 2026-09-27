@@ -1,14 +1,10 @@
 The server gets detections from your BirdNET device or BirdWeather station, renders the pictures, and sends them to your frames. It also runs the Featherframe webapp, where you add frames and change settings.
 
-You can use the hosted server, install it on your BirdNET device, or run it in Docker on a NAS or home server.
+You can use Featherframe Cloud, install it on your BirdNET device, or run it in Docker on a NAS or home server.
 
-## Hosted
+## Featherframe Cloud
 
-If you don't have a BirdNET device, or don't want to run Featherframe yourself, use the hosted server.
-
-1. Sign up at [featherframe.app](https://featherframe.app).
-2. In the Featherframe webapp, go to **Detection source** and [connect your source](Detection-sources).
-3. [Flash](Flash-the-frame) and [add](Add-a-frame) your frame.
+Featherframe Cloud runs the server for you, at [cloud.featherframe.app](https://cloud.featherframe.app). A ready-made frame is set up on it from your phone: see [Set up your frame](Set-up-your-frame). For a frame you built, join the waitlist at [featherframe.app](https://featherframe.app), and you'll get an invitation by email. Then [flash](Flash-the-frame) and [add](Add-a-frame) your frame.
 
 ## On your BirdNET device
 

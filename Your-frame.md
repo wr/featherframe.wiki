@@ -1,0 +1,61 @@
+What your frame's buttons do, what its light and screen are telling you, and when the picture changes.
+
+## Buttons
+
+From the USB-C port, the buttons are:
+
+| Button | What it does |
+|---|---|
+| **KEY0** | Check for a new picture now. |
+| **KEY1** | Show today's collage for 5 minutes. |
+| **KEY2** | Show the frame's status for 5 minutes.<br>**Hold 3 seconds:** change Wi-Fi. See [Change Wi-Fi](Troubleshooting#change-wi-fi).<br>**Hold while plugging in:** forget Wi-Fi. |
+| **KEY3** | Restart the frame. |
+
+While the frame works on a press, a label at the bottom of the picture says what it's doing, such as **Loading image**, **Loading collage**, or **Already up-to-date**.
+
+## The light
+
+A small light behind the mat says what the frame is doing. It's dark while the frame shows pictures normally.
+
+| Color | Meaning |
+|---|---|
+| White, breathing | Starting up or restarting. |
+| Blue, breathing | Wi-Fi setup is open. Join **Featherframe-Setup** on your phone. |
+| Amber, breathing | Showing its setup code. On a self-hosted server: waiting to be added. |
+| Purple, fast breathing | Installing a firmware update. |
+| Red, blinking | Can't join Wi-Fi. |
+| Orange, blinking | On Wi-Fi, but can't reach Featherframe. |
+| Green for 3 seconds | Connected. |
+
+If you built your frame, it has a light only if you [added one](Status-LED).
+
+## What the screen shows
+
+| On the screen | What it means |
+|---|---|
+| Three setup steps and **Featherframe-Setup** | Wi-Fi setup is open. See [Set up your frame](Set-up-your-frame#2-connect-it-to-wi-fi). The third step is only for a self-hosted server. |
+| **Connecting** | The frame is joining Wi-Fi and reaching Featherframe. |
+| A six-letter code and a QR code | The frame isn't set up yet, or it was removed from its account. See [Set up your frame](Set-up-your-frame#3-scan-the-code). |
+| **No detections yet** | The frame is set up and waiting for the first detection. **Listening since** says when it started. |
+| **Detection source unreachable** | Featherframe can't get detections. Check **Detection source** in your Featherframe webapp. See [Troubleshooting](Troubleshooting#detection-sources). |
+| A line under the picture: **No detections since** a time | Your detector hasn't heard anything for several hours. Check that it's running. |
+| A line under the picture: **Detection source unreachable since** a time | Featherframe hasn't reached your detection source for an hour. |
+| **Can't reach Wi-Fi** | The frame can't join your Wi-Fi. It keeps trying, and says when it will try next. See [Troubleshooting](Troubleshooting#the-frame-cant-join-your-wi-fi). |
+| **Can't reach server** | The frame is on Wi-Fi but can't reach Featherframe. It keeps trying, and says when it will try next. See [Troubleshooting](Troubleshooting#cant-reach-server). |
+| A small circle in the bottom corner | The frame hasn't been able to check in for 30 minutes. It keeps the last picture, and the circle goes once it's back. |
+| **Add this frame on the Featherframe webapp** | Self-hosted only: the frame is waiting to be added. See [Add a frame](Add-a-frame#self-hosted). |
+
+## When the picture changes
+
+The picture changes when your detector hears a species. Most of the day, nothing moves. Featherframe waits on purpose:
+
+- **During quiet hours**, every frame shows the day's collage. Quiet hours are sunset to sunrise unless you [change them](Settings#collage).
+- **A species heard for the first time today** needs a confident detection or a second one, so a mistaken detection doesn't reach your wall.
+- **A species new today** stays up to 90 minutes. Common species don't replace it, but another new one can.
+
+> [!TIP]
+> To show a picture now, open **Tools** under the preview in your Featherframe webapp, then click **Refresh**, or type a species under **Manual override** and click **Show**.
+
+The EE03 changes its picture in about a second. The EE02's color screen takes about 15 seconds, and flashes while it does. That's normal for its six-ink screen.
+
+To choose what a frame shows, such as the collage all day, see [Settings](Settings#frames).

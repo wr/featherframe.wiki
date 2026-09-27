@@ -16,19 +16,10 @@
 
 ## Buttons
 
-The XIAO boards come with four buttons, shown in order below:
-
-|   |   |
-| --- | --- |
-| **USB-C**| Power input and [USB firmware flashing](Flash-the-frame) |
-| **KEY0** | Check for a new picture |
-| **KEY1** | Show today's collage |
-| **KEY2** | Show the frame's status<br>**Hold 3 seconds:** change Wi-Fi.<br>**Hold while turning on:** erase all settings, including Wi-Fi |
-| **KEY3** | Reset the frame |
-| **Switch** | Power on/off when on battery power only |
+The XIAO board has a USB-C port for power and [USB firmware flashing](Flash-the-frame), four buttons, and a power switch that matters only on [battery](Battery). What each button does is on [Your frame](Your-frame#buttons).
 
 ## Status LED (optional)
 
-You can add a small colour LED behind the mat that shows what the frame is doing. See [Status LED](Status-LED).
+You can add a small color LED behind the mat that shows what the frame is doing. See [Status LED](Status-LED).
 
 Next: [Flash the frame](Flash-the-frame).
