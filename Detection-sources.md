@@ -28,7 +28,7 @@ BirdNET-Pi sends each detection to Featherframe as a notification.
 4. Set the notification body to the body from the Featherframe webapp, exactly as shown.
 5. Save in BirdNET-Pi, then click **Save** in the Featherframe webapp.
 
-The Featherframe webapp shows how many detections have arrived. Send a test notification from BirdNET-Pi to check.
+The Featherframe webapp shows how many detections have arrived. Send a test notification from BirdNET-Pi to check. On Featherframe Cloud, a test or a detection can take up to 5 minutes to show, and during quiet hours it waits until they end.
 
 The URL ends with a code that only your Featherframe knows. To make a new one, click the refresh button next to the URL, then paste the new URL into BirdNET-Pi. The old URL stops working.
 
@@ -64,7 +64,7 @@ BirdNET-Go sends each detection to Featherframe through a webhook.
 > [!IMPORTANT]
 > Without this rule, BirdNET-Go sends only species it has never heard before.
 
-To check the connection, click **Test Provider** on the **Channels** tab. Reload the Featherframe webapp: it shows **Test received**, and then how many detections have arrived.
+To check the connection, click **Test Provider** on the **Channels** tab. Reload the Featherframe webapp: it shows **Test received**, and then how many detections have arrived. On Featherframe Cloud, this can take up to 5 minutes, and during quiet hours it waits until they end.
 
 As with BirdNET-Pi, the refresh button next to the URL makes a new one. Paste it into BirdNET-Go afterward.
 

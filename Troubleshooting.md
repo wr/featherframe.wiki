@@ -75,7 +75,7 @@ BirdNET-Pi sends each detection to Featherframe. The Featherframe webapp shows h
 
 - In BirdNET-Pi, go to **Tools** → **Settings** → **Notifications**. Check that the Apprise URL and notification body match the ones in your Featherframe webapp. Use the copy buttons.
 - If you made a new URL in the Featherframe webapp, paste it in again: the old one stops working.
-- Send a test notification from BirdNET-Pi, or wait for the next detection.
+- Send a test notification from BirdNET-Pi, or wait for the next detection. On Featherframe Cloud, it can take up to 5 minutes to show, and during quiet hours it waits until they end.
 - On a self-hosted server, BirdNET-Pi must be able to reach it on your network.
 
 ### BirdNET-Go
@@ -86,7 +86,7 @@ BirdNET-Go sends each detection to Featherframe. The Featherframe webapp shows h
 
 - In BirdNET-Go, go to **Settings** → **Notifications** → **Channels**. Check that **Enable Push Notifications** is on, the Featherframe provider is turned on, and its webhook URL matches the one in your Featherframe webapp. Use the copy button.
 - If you made a new URL in the Featherframe webapp, paste it in again: the old one stops working.
-- Click **Test Provider**, then reload the Featherframe webapp. The play button on a rule doesn't reach Featherframe: BirdNET-Go sends rule tests to its notification bell only. If the Featherframe webapp doesn't show **Test received**, BirdNET-Go can't reach Featherframe. On a self-hosted server, both must be on the same network.
+- Click **Test Provider**, wait up to 5 minutes on Featherframe Cloud (until quiet hours end, during them), then reload the Featherframe webapp. The play button on a rule doesn't reach Featherframe: BirdNET-Go sends rule tests to its notification bell only. If the Featherframe webapp doesn't show **Test received**, BirdNET-Go can't reach Featherframe. On a self-hosted server, both must be on the same network.
 
 **Test received, but only new species arrive**
 

@@ -49,7 +49,7 @@ To hide a species, see [Hide a species](Detection-sources#hide-a-species).
 
 - How often it's rebuilt during the day.
 - The most species it shows. Leave blank for no limit.
-- **Quiet hours**: sunset to sunrise, or times you choose, such as 10:00 PM → 6:00 AM. During quiet hours, every frame shows the day's collage.
+- **Quiet hours**: 10:00 PM → 6:00 AM unless you change them, or sunset to sunrise. During quiet hours, every frame shows the day's collage.
 - Whether to generate it with AI, and its **Tree branch**: **Seasonal**, **Daily weather**, or **Bare**.
 
 ### AI image generation
