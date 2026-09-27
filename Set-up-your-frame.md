@@ -18,7 +18,7 @@ Connect the frame to power. The screen shows three setup steps, and the light br
 2. Tap **Configure WiFi**.
 3. Choose your Wi-Fi network, enter its password, and tap **Save**.
 
-The frame shows **Connecting**.
+The frame shows **Connecting** (EE02), or **Connecting to Wi-Fi** and then **Connecting to server** (EE03).
 
 If no page opens, stay on **Featherframe-Setup** and go to `http://192.168.4.1` in your phone's browser.
 
@@ -29,7 +29,7 @@ When the frame is online, it shows a six-letter code beside a QR code, and the l
 - Scan the QR code with your phone's camera, and open the link.
 - Or go to [cloud.featherframe.app](https://cloud.featherframe.app), enter the code under **Set up a new frame**, and tap **Continue**.
 
-The code works for a limited time. If it expires, the frame shows a new one within a minute.
+The code works for a day, and the frame says when it expires. If it expires, the frame shows a new one within a minute.
 
 ## 4. Fill in the setup page
 

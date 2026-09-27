@@ -8,7 +8,7 @@ A new frame shows a six-letter code, and a kit shows a QR code beside it. Add it
 
 - **Scan the QR code** with a phone that's signed in to your Featherframe webapp, then tap **Add this frame to your account**.
 - **Enter the code:** in your Featherframe webapp, in the **Frames** section, click **⋯**, then **Pair a frame**, and enter the code.
-- **Scan the QR code while signed out,** and enter your account's email. Click the link that's sent to it.
+- **Scan the QR code while signed out,** and enter your account's email. Click the link in the email **Add a frame to Featherframe** within 15 minutes.
 
 If you built the frame yourself, you need an invitation to Featherframe Cloud: join the waitlist at [featherframe.app](https://featherframe.app), and confirm your address from the email it sends. You'll get an invitation by email.
 

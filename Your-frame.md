@@ -11,7 +11,7 @@ From the USB-C port, the buttons are:
 | **KEY2** | Show the frame's status for 5 minutes.<br>**Hold 3 seconds:** change Wi-Fi. See [Change Wi-Fi](Troubleshooting#change-wi-fi).<br>**Hold while plugging in:** forget Wi-Fi. |
 | **KEY3** | Restart the frame. |
 
-While the frame works on a press, a label at the bottom of the picture says what it's doing, such as **Loading image**, **Loading collage**, or **Already up-to-date**.
+After a press, a label at the bottom of the picture says what happened. The EE03 also shows one while it works, such as **Loading image**. A label such as **Check failed** or **Collage failed** means the frame couldn't reach Featherframe: try again. **No collage yet** means today's collage hasn't been drawn.
 
 ## The light
 
@@ -34,7 +34,8 @@ If you built your frame, it has a light only if you [added one](Status-LED).
 | On the screen | What it means |
 |---|---|
 | Three setup steps and **Featherframe-Setup** | Wi-Fi setup is open. See [Set up your frame](Set-up-your-frame#2-connect-it-to-wi-fi). On Featherframe Cloud, the third step says to scan the code; if yours asks for an IP address instead, skip it. On a self-hosted server, the third step is the server's address, needed only if the frame doesn't find it by itself. |
-| **Connecting** | The frame is joining Wi-Fi and reaching Featherframe. |
+| **Connecting**, or **Connecting to Wi-Fi** and **Connecting to server** | The frame is joining Wi-Fi and reaching Featherframe. |
+| **Waiting for the first image** | The frame reached Featherframe, which hasn't drawn its first picture yet. |
 | A six-letter code and a QR code | The frame isn't set up yet, or it was removed from its account. See [Set up your frame](Set-up-your-frame#3-scan-the-code). |
 | **No detections yet** | The frame is set up and waiting for the first detection. **Listening since** says when it started. |
 | **Detection source unreachable** | Featherframe can't get detections. Check **Detection source** in your Featherframe webapp. See [Troubleshooting](Troubleshooting#detection-sources). |

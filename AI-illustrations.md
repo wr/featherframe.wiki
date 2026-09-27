@@ -38,6 +38,7 @@ Add your image API key under **Settings** → **AI image generation**. Then you 
 | High | $0.07 |
 | Extra high | $0.10 |
 | Max | $0.20 |
+| Auto | The model chooses |
 
 Measured with `gpt-image-2.5-sunburst` and three of Audubon's illustrations as references. The references cost about $0.02 of every image, so Low saves little. In tests, Low blurred faces and small details. Medium to Max differed mostly in fine lines, which the grayscale screen mostly hides.
 
@@ -62,7 +63,7 @@ A longer collage interval means fewer collages.
 |---|---|---|
 | **OpenAI** (default) | `gpt-image-2.5-sunburst` | Chosen over `-flare`, which often generated two birds when asked for one. Only the 2.5 models support Extra high and Max. Older models use High instead. |
 | **Google Gemini** | `gemini-2.5-flash-image` | |
-| **Replicate** | `black-forest-labs/flux-kontext-pro` | One key works for many models. Can't write the species description (see step 1 below). |
+| **Replicate** | `black-forest-labs/flux-kontext-pro` | One key works for many models. Can't write the species description (see [How AI illustrations are made](How-AI-illustrations-are-made#1-the-ai-ornithologist)). |
 | **Your own server** | AUTOMATIC1111 or ComfyUI | No key, no cost per image. |
 
 To write the species description with a different provider, open **Advanced**. You can choose OpenAI, Gemini, Anthropic, or a local server like Ollama or LM Studio. Without one, Featherframe still generates illustrations, but without a description of the species.
@@ -77,7 +78,7 @@ When Featherframe generates an image, it sends only:
 - The species description.
 - Up to three of Audubon's illustrations, at reduced size.
 
-It doesn't send your detections, location, or settings.
+It doesn't send your detections, location, or settings. With the collage's **Tree branch** set to **Daily weather**, it also sends your station's location, rounded to about a kilometer, to OpenAI to look up the day's weather.
 
 ## Manage AI illustrations
 

@@ -21,7 +21,7 @@ Click a frame to change its settings. Each frame shows only the settings it supp
 | **Power** | **USB** or **Battery**. Kits only. See [Battery](Battery). |
 | **Update interval** | How often the frame checks for a new picture, from 1 minute to 1 day. Kits only. A kit on USB gets new pictures right away, so this shows **Instant**. |
 | **Screen size** | Only for screens that don't report their size. |
-| **Advanced** | The mat's size and position, a **Mat guide** line to help you set them, and **Reset to defaults**. Kits only. Leave the mat at 0 unless your frame has a paper mat over the screen. |
+| **Advanced** | The mat's size and position, a **Mat guide** line to help you set them, and **Reset to defaults**. Kits only. Both kits start at the 4% inset their mats need. Set it to 0 only on a frame with no mat. |
 | **Details** | Information the frame reports: IP address, firmware, screen, board, and ID. |
 
 When a new screen asks to connect, it appears at the top of the list with **Add** and **Ignore**. Ignored screens move to the bottom of the list.

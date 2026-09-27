@@ -29,7 +29,7 @@ Firmware from the installer can start on Featherframe Cloud, and then shows a si
 
 1. Hold **KEY2** for 3 seconds. The frame opens **Featherframe-Setup**.
 2. On your phone, join **Featherframe-Setup**, and tap **Configure WiFi**.
-3. Under **Server URL**, enter your server's address with `http://` and the port, for example `http://birdnet.local:8181`.
+3. Under **Server URL (optional)**, enter your server's address with `http://` and the port, for example `http://birdnet.local:8181`.
 4. Check your Wi-Fi details, and tap **Save**.
 
 ## Update the firmware
