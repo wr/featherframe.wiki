@@ -33,7 +33,7 @@ If you built your frame, it has a light only if you [added one](Status-LED).
 
 | On the screen | What it means |
 |---|---|
-| Three setup steps and **Featherframe-Setup** | Wi-Fi setup is open. See [Set up your frame](Set-up-your-frame#2-connect-it-to-wi-fi). If the third step asks for an IP address, skip it: that's for a self-hosted server. |
+| Three setup steps and **Featherframe-Setup** | Wi-Fi setup is open. See [Set up your frame](Set-up-your-frame#2-connect-it-to-wi-fi). On Featherframe Cloud, the third step says to scan the code; if yours asks for an IP address instead, skip it. On a self-hosted server, the third step is the server's address, needed only if the frame doesn't find it by itself. |
 | **Connecting** | The frame is joining Wi-Fi and reaching Featherframe. |
 | A six-letter code and a QR code | The frame isn't set up yet, or it was removed from its account. See [Set up your frame](Set-up-your-frame#3-scan-the-code). |
 | **No detections yet** | The frame is set up and waiting for the first detection. **Listening since** says when it started. |
