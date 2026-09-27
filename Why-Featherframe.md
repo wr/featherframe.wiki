@@ -18,7 +18,7 @@ Featherframe also has John Gould's *The Birds of Europe*, *The Birds of Australi
 
 - **It looks like paper.** No glow, no backlight. It reads as a print, not a screen.
 - **It's calm.** The picture changes only when a new species shows up. Most of the day, nothing moves.
-- **It uses no power to show a picture.** A frame can run on a battery for weeks.
+- **It uses no power to show a picture.** The picture stays on the screen with the power off.
 
 ## What I care about
 

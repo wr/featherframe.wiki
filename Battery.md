@@ -1,4 +1,4 @@
-The kits can run on USB-C power or on a battery. Start with USB. Use a battery if there's no outlet where you want to hang the frame.
+Featherframe kits run on USB-C power and don't come with a battery. If there's no outlet where you want to hang the frame, you can add your own.
 
 ## USB or battery?
 
@@ -9,7 +9,7 @@ The kits can run on USB-C power or on a battery. Start with USB. Use a battery i
 | Firmware updates | Anytime | At a check-in, if the battery is above 3.70 V |
 | Cable | Yes | No |
 
-## Set up a battery
+## Add a battery
 
 1. Connect a protected single-cell (1S) LiPo battery with a JST-PH connector to the driver board. The frame charges it over USB-C.
 2. In your Featherframe webapp, click the frame in the **Frames** list.

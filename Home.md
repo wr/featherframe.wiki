@@ -26,7 +26,7 @@ Featherframe shows the birds your BirdNET or BirdWeather station identifies as i
 - [Species and illustrations](Species-and-illustrations): which illustration each species gets
 - [AI illustrations](AI-illustrations): generated illustrations and collages, costs, and privacy
 - [How AI illustrations are made](How-AI-illustrations-are-made): the AI ornithologist, art direction, and the style prompt
-- [Battery](Battery): USB or battery power
+- [Battery](Battery): add your own battery
 - [Troubleshooting](Troubleshooting)
 
 ## Develop

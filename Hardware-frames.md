@@ -31,7 +31,7 @@ The EE03 changes quickly and quietly, so it keeps up with every new species. The
 ## Power
 
 - **USB-C** (recommended): any phone charger. New pictures show up right away.
-- **Battery**: a protected single-cell (1S) LiPo with a JST-PH connector. A 2000 mAh cell lasts weeks to months. See [Battery](Battery).
+- **Battery** (not included with a kit): a protected single-cell (1S) LiPo with a JST-PH connector. A 2000 mAh cell lasts weeks to months. See [Battery](Battery).
 
 ## Other screens
 
