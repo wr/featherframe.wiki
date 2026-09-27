@@ -16,9 +16,9 @@ What to do when something isn't working. [Your frame](Your-frame) explains each 
 ### The frame can't join your Wi-Fi
 
 - The frame needs 2.4 GHz Wi-Fi. If your router is 5 GHz only, turn on 2.4 GHz in its settings.
-- Check the password: hold **KEY3** for 3 seconds, join **Featherframe-Setup**, and enter it again.
+- If the setup page says **Couldn't find** your network, check its name, or bring the frame closer to your router.
+- If it says **Couldn't join**, or you have a new router or moved, [change Wi-Fi](#change-wi-fi) and enter the password again.
 - Networks that ask for a username as well as a password, like eduroam at many universities, don't work. Use your phone's hotspot, or a network that needs only a password.
-- If you have a new router or moved, see [Change Wi-Fi](#change-wi-fi).
 
 ### Can't reach server
 
@@ -29,7 +29,7 @@ The frame is on Wi-Fi but can't reach Featherframe. It keeps trying by itself.
 
 ### The code expired
 
-A setup code works for a day, and the frame says when it expires. The frame then shows a new one within a minute. Scan the new one.
+A setup code works for a day, and the frame says when it expires. Within a minute, it shows a new one to scan.
 
 ### The picture doesn't change
 
@@ -40,8 +40,8 @@ This is often on purpose. See [When the picture changes](Your-frame#when-the-pic
 ### The sign-in email doesn't arrive
 
 - Check your spam folder.
-- A sign-in link is sent only to the email you set up with. The page says the same thing either way, so check you typed the same address.
-- A sign-in link works once, for 15 minutes. To get a new one, go to [cloud.featherframe.app](https://cloud.featherframe.app) and enter your email again.
+- A sign-in link goes only to the email you set up with, though the page looks the same for any address. Check you typed that one.
+- A link works once, for 15 minutes. For a new one, enter your email again at [cloud.featherframe.app](https://cloud.featherframe.app).
 
 ### You set up with the wrong email
 
@@ -55,10 +55,10 @@ After 30 days, email [help@featherframe.app](mailto:help@featherframe.app).
 
 ### The frame was set up by the person who gave it
 
-If the frame shows pictures but you can't sign in, it's in the giver's account. Ask them to do one of these in their Featherframe webapp:
+If the frame shows pictures but you can't sign in, it's in the giver's account. Ask them to do one of these:
 
-- Go to **Settings** → **General**, and change **Email** to yours. Do this only if it's their only frame: everything in the account moves to you.
-- Or click the frame in the **Frames** list, then **Remove**. The frame shows a setup code. Then start at [Scan the code](Set-up-your-frame#3-scan-the-code).
+- Change **Email** in **Settings** → **General** to yours. Do this only if it's their only frame: everything in the account moves to you.
+- Or [give the frame away](#give-the-frame-away). You then start at [Scan the code](Set-up-your-frame#3-scan-the-code).
 
 ### The confirmation link expired
 
@@ -72,7 +72,7 @@ To check your detection source, click **Test connection** in your Featherframe w
 
 **Not reachable**
 
-- Check the station ID. You can paste your station's page URL instead, like `https://app.birdweather.com/stations/12345`. Find it by opening your station on [app.birdweather.com](https://app.birdweather.com).
+- Check the station ID, or paste your station's page URL instead, like `https://app.birdweather.com/stations/12345`. Open your station on [app.birdweather.com](https://app.birdweather.com) to find it.
 - On a self-hosted server, its device must be connected to the internet.
 
 **No station near you**
@@ -81,28 +81,23 @@ In your Featherframe webapp, go to **Detection source**, and paste the URL of th
 
 ### BirdNET-Pi
 
-BirdNET-Pi sends each detection to Featherframe. The Featherframe webapp shows how many detections have arrived.
-
 **Waiting for the test**
 
-- In BirdNET-Pi, go to **Tools** → **Settings** → **Notifications**. Check that the Apprise URL and notification body match the ones in your Featherframe webapp. Use the copy buttons.
-- If you made a new URL in the Featherframe webapp, paste it in again: the old one stops working.
-- Send a test notification from BirdNET-Pi, or wait for the next detection. On Featherframe Cloud, it can take up to 5 minutes to show, and during quiet hours it waits until they end.
+- In BirdNET-Pi, go to **Tools** → **Settings** → **Notifications**. Check that the Apprise URL and notification body match your Featherframe webapp's. Use the copy buttons. A new URL made in the webapp replaces the old one: paste it in again.
+- Send a test notification from BirdNET-Pi, or wait for the next detection. On Featherframe Cloud, it can take 5 minutes to show, or until quiet hours end.
 - On a self-hosted server, BirdNET-Pi must be able to reach it on your network.
 
 ### BirdNET-Go
 
-BirdNET-Go sends each detection to Featherframe. The Featherframe webapp shows how many detections have arrived.
-
 **Waiting for the test**
 
-- In BirdNET-Go, go to **Settings** → **Notifications** → **Channels**. Check that **Enable Push Notifications** is on, the Featherframe provider is turned on, and its webhook URL matches the one in your Featherframe webapp. Use the copy button.
-- If you made a new URL in the Featherframe webapp, paste it in again: the old one stops working.
-- Click **Test Provider**, wait up to 5 minutes on Featherframe Cloud (until quiet hours end, during them), then reload the Featherframe webapp. The play button on a rule doesn't reach Featherframe: BirdNET-Go sends rule tests to its notification bell only. If the Featherframe webapp doesn't show **Test received**, BirdNET-Go can't reach Featherframe. On a self-hosted server, both must be on the same network.
+- In BirdNET-Go, go to **Settings** → **Notifications** → **Channels**. Check that **Enable Push Notifications** and the Featherframe provider are on, and its webhook URL matches your Featherframe webapp's. Use the copy button. A new URL made in the webapp replaces the old one: paste it in again.
+- Click **Test Provider**, then reload the Featherframe webapp. On Featherframe Cloud, the test can take 5 minutes, or until quiet hours end. A rule's play button tests only BirdNET-Go's notification bell, not Featherframe.
+- If the webapp doesn't show **Test received**, BirdNET-Go can't reach Featherframe. On a self-hosted server, both must be on the same network.
 
 **Test received, but only new species arrive**
 
-- Check the rule on the **Rules** tab: event **Detection Occurred**, action **Push notification**, cooldown **0**. With a cooldown, BirdNET-Go sends one detection per cooldown for all species together.
+- Check the rule on the **Rules** tab: event **Detection Occurred**, action **Push notification**, cooldown **0**. With a cooldown, BirdNET-Go sends one detection per cooldown across all species.
 
 ## Move, give away, or reset a frame
 
@@ -110,10 +105,15 @@ BirdNET-Go sends each detection to Featherframe. The Featherframe webapp shows h
 
 1. Hold **KEY3** for 3 seconds. The frame opens **Featherframe-Setup**, and the light breathes blue.
 2. On your phone, join **Featherframe-Setup**.
-3. Tap **Configure WiFi**, then enter the new network's name and password. Leave **Server URL (optional)** as it is.
-4. Tap **Save**.
+3. Tap **Connect to Wi-Fi**.
+4. Tap **Show networks**.
+5. Tap the new network.
+6. Enter its password under **Password**.
+7. Tap **Save**.
 
-If you don't finish within 10 minutes, the frame goes back to its old network.
+Leave **Server** as it is. The frame then shows its picture again.
+
+To leave without a change, tap **Exit setup**. If you don't finish within 10 minutes, the frame goes back to its old network.
 
 ### Give the frame away
 
@@ -125,10 +125,10 @@ Hold **KEY3** while you plug the frame in. It forgets its Wi-Fi and opens **Feat
 
 ### Reset everything
 
-For a frame you built: the USB installer's **Erase device** option clears everything the frame has saved. See [Flash the frame](Flash-the-frame).
+For a frame you built, the USB installer's **Erase device** option clears everything the frame has saved. See [Flash the frame](Flash-the-frame).
 
 > [!CAUTION]
-> Don't erase a frame from Wells Workshop. After an erase, a new owner can't set it up on Featherframe Cloud without help, though your own account can still add it with **Pair a frame**. To hand it on, [give it away](#give-the-frame-away) instead.
+> Don't erase a frame from Wells Workshop. After an erase, a new owner can't set it up on Featherframe Cloud without help, though your own account can still add it with **Pair a frame**. To hand it on, [give it away](#give-the-frame-away).
 
 ## Self-hosted
 

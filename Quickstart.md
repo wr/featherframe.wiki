@@ -55,7 +55,7 @@ The Featherframe webapp shows how many detections have arrived.
 ## 4. Add the frame
 
 - **Featherframe Cloud:** the frame shows a six-letter code. In the **Frames** list, click **⋯**, then **Pair a frame**, and enter the code.
-- **Self-hosted:** click **Add** next to the new frame at the top of the **Frames** list. If the frame shows a six-letter code instead, [connect it to your server](Flash-the-frame#connect-to-your-own-server).
+- **Self-hosted:** the frame shows a six-letter code. [Connect it to your server](Flash-the-frame#connect-to-your-own-server), then click **Add** next to the new frame at the top of the **Frames** list.
 
 See [Add a frame](Add-a-frame).
 

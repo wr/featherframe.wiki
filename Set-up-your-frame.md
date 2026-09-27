@@ -14,13 +14,19 @@ Connect the frame to power. The screen shows three setup steps, and the light br
 
 ## 2. Connect it to Wi-Fi
 
-1. On your phone, open the Wi-Fi settings and join **Featherframe-Setup**. A setup page opens.
-2. Tap **Configure WiFi**.
-3. Choose your Wi-Fi network, enter its password, and tap **Save**.
+1. On your phone, open the Wi-Fi settings and join **Featherframe-Setup**. The **Connect to Wi-Fi** page opens.
+2. Tap your Wi-Fi network. If it isn't in the list, tap **Refresh**, or type its name under **Network**.
+3. Enter its password under **Password**.
+4. Under **Server**, keep **Featherframe Cloud**.
+5. Tap **Save**.
 
 On Android, if your phone asks whether to stay connected to a network without internet, choose to stay connected.
 
-The frame shows **Connecting**, or **Connecting to Wi-Fi** and then **Connecting to server**. The light pulses blue while the frame joins your network, then breathes green. If it pulses red twice instead, the frame couldn't join: check the password and tap **Save** again.
+The page says **Connecting to your Wi-Fi…**, then **Connected.** **Featherframe-Setup** closes, and your phone goes back to its usual Wi-Fi.
+
+The frame shows **Connecting**, or **Connecting to Wi-Fi** and then **Connecting to server**. The light pulses blue while the frame joins your network, then breathes green.
+
+If the frame hasn't joined after 40 seconds, the page says **Couldn't join that network**, and the light pulses red twice. Check the password, then tap **try again**.
 
 If no page opens, stay on **Featherframe-Setup** and go to `http://192.168.4.1` in your phone's browser.
 

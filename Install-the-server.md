@@ -20,7 +20,8 @@ You can install Featherframe alongside [BirdNET-Pi](https://github.com/Nachtzust
 
 2. When it finishes, the installer prints the address of your Featherframe webapp, for example `http://birdnet.local:8181`. Open it.
 3. Go to **Detection source** and [connect your source](Detection-sources).
-4. [Install the firmware](Flash-the-frame), then [add the frame](Add-a-frame).
+4. [Install the firmware](Flash-the-frame), and [connect the frame to your server](Flash-the-frame#connect-to-your-own-server). Leave its address blank.
+5. [Add the frame](Add-a-frame).
 
 > [!NOTE]
 > Featherframe uses port 8181, so it doesn't clash with BirdNET-Go on 8080.
@@ -94,18 +95,19 @@ Featherframe runs in Docker on any Linux machine on the same network as your Bir
 
 4. Open `http://<your-server>:8181`.
 5. Go to **Detection source** and [connect your source](Detection-sources).
-6. [Install the firmware](Flash-the-frame), then [add the frame](Add-a-frame).
+6. [Install the firmware](Flash-the-frame), and [connect the frame to your server](Flash-the-frame#connect-to-your-own-server). Leave its address blank.
+7. [Add the frame](Add-a-frame).
 
 Settings, frames, and AI illustrations are kept in the `data` folder beside `docker-compose.yml`. The illustrations aren't downloaded up front: each one is fetched the first time it's needed.
 
 ### Frames find the server by themselves
 
-The container uses host networking, so frames on your network find the server with no address to type in. Host networking needs Linux, which most NASes run.
+The container uses host networking, so a frame set to **Self-hosted** finds the server with no address to type in. Host networking needs Linux, which most NASes run.
 
 If you can't use host networking, for example on Docker Desktop:
 
 1. In `docker-compose.yml`, delete `network_mode: host`, and uncomment `ports` and `FEATHERFRAME_NO_MDNS`.
-2. Enter `http://<your-server>:8181` as each frame's server address. See [Connect to your own server](Flash-the-frame#connect-to-your-own-server).
+2. On each frame, choose **Self-hosted** under **Server**, and enter `http://<your-server>:8181`. See [Connect to your own server](Flash-the-frame#connect-to-your-own-server).
 
 ### Update the container
 

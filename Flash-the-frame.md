@@ -19,17 +19,21 @@ You install the firmware once over USB. After that, updates install over Wi-Fi.
 > [!NOTE]
 > On Featherframe Cloud, if the frame already has the latest firmware and Wi-Fi, **Connect** adds it to your account. You don't need to install anything.
 
-On a self-hosted server, the frame then appears at the top of the **Frames** list. If it shows a six-letter code instead, [connect it to your server](#connect-to-your-own-server).
+On a self-hosted server, the frame then shows a six-letter code. [Connect it to your server](#connect-to-your-own-server), and it appears at the top of the **Frames** list.
 
 
 ## Connect to your own server
 
-Firmware from the installer can start on Featherframe Cloud, and then shows a six-letter code. To use your own server instead:
+Firmware from the installer starts on Featherframe Cloud, and then shows a six-letter code. To use your own server instead:
 
 1. Hold **KEY3** for 3 seconds. The frame opens **Featherframe-Setup**.
-2. On your phone, join **Featherframe-Setup**, and tap **Configure WiFi**.
-3. Under **Server URL (optional)**, enter your server's address with `http://` and the port, for example `http://birdnet.local:8181`.
-4. Check your Wi-Fi details, and tap **Save**.
+2. On your phone, join **Featherframe-Setup**.
+3. Tap **Connect to Wi-Fi**. Leave **Network** and **Password** blank to keep the frame's Wi-Fi.
+4. Under **Server**, choose **Self-hosted**.
+5. Enter your server's address with `http://` and the port, for example `http://birdnet.local:8181`. Or leave it blank, and the frame finds the server on your network.
+6. Tap **Save**.
+
+When the page says **Connected.**, add the frame in your Featherframe webapp. See [Add a frame](Add-a-frame#self-hosted).
 
 ## Update the firmware
 
