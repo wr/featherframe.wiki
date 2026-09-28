@@ -57,7 +57,7 @@ On a self-hosted server, the third setup step is the server's address. Enter it 
 
 The picture changes each time your detector hears a species. It waits in two cases:
 
-- **During quiet hours**, every frame shows the day's collage. Quiet hours are sunset to sunrise unless you [change them](Settings#collage).
+- **During quiet hours**, a frame showing individual detections shows the day's collage. Quiet hours are sunset to sunrise unless you [change them](Settings#collage).
 - **A species your detector has never heard before** needs a confident detection or a second one, so a mistaken detection isn't shown.
 
 > [!TIP]
