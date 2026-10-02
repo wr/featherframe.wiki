@@ -12,7 +12,11 @@ AI image generation is polarizing. I know. Here's why it's in Featherframe, and 
 
 ## AI features
 
-Add your image API key under **Settings** → **AI image generation**. Then you can turn on two features:
+Add your image API key under **Settings** → **AI image generation**.
+
+If your image provider lets you set a monthly budget, set one there too. Featherframe stops generating at its **Monthly limit**, and the provider's budget also covers anything else that uses the key.
+
+Then you can turn on two features:
 
 - **AI illustrations** for species no book has, generated in Audubon's style.
 - **AI collages** that show the day's species together in one scene, instead of a grid.
