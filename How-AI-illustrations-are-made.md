@@ -48,7 +48,7 @@ The image model also gets three of Audubon's illustrations, at reduced size. Sim
 
 Featherframe matches the paper color to the screen. It doesn't crop the illustration.
 
-The caption is set like Audubon's: the title in script, the Latin name, and a legend that names the figures and the plant, like "Male, 1. Female, 2." and "Chestnut Oak. Quercus prinus." Where Audubon's illustrations show their number, like "Plate CLIX", AI illustrations show ✦.
+The caption is set like Audubon's: the title in script, the Latin name, and a legend that names the figures and the plant, like "Male, 1. Female, 2." and "Chestnut Oak. Quercus prinus." Where Audubon's illustrations show their number, like "Plate CLIX", AI illustrations show ✦. The other corner names the artist, like "John James Audubon". On an AI illustration it says "AI illustration after Audubon".
 
 Featherframe saves each illustration's brief, art direction, plant, and references with it, and they're included in backups.
 
