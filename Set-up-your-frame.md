@@ -41,11 +41,14 @@ The code works for a day, and the frame says when it expires. If it expires, the
 
 ## 4. Fill in the setup page
 
-1. Enter your email address. You'll use it to sign in to your Featherframe webapp.
-2. Under **Detection source**, choose where the frame's species come from:
-   - **A BirdWeather station near me:** no equipment needed. Choose a station near where the frame will hang. To look somewhere else, type a ZIP code or town and tap **Find**, or tap **Use my location**. If no station is near you, type a larger town nearby and choose the closest one.
-   - **My BirdNET-Pi** or **My BirdNET-Go:** your own detector. You'll connect it after setup. See [Detection sources](Detection-sources).
-3. Tap **Set up frame**.
+1. Tap **Get started**.
+2. Choose a station near where the frame will hang, then tap **Continue**. Stations are microphones that people set up at home and share on BirdWeather, and the frame will show the birds the one you choose hears. To look somewhere else, type a ZIP code or town and tap **Find**, or tap the arrow in the search box to use your current location. If no station is near you, type a larger town nearby and choose the closest one.
+3. Under **Create your account**, enter your email. You'll use it to sign in to your Featherframe webapp.
+4. Tap **Set up frame**.
+
+If you have your own BirdNET-Pi or BirdNET-Go, tap **I have my own BirdNET station** in step 2 and choose it instead. You'll connect it after setup. See [Detection sources](Detection-sources).
+
+If you already have a Featherframe Cloud account, tap **I already have an account** instead of **Get started**, and enter your email. We'll email you a code that adds the frame.
 
 Your phone is now signed in to your Featherframe webapp, at [cloud.featherframe.app](https://cloud.featherframe.app).
 
