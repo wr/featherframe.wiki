@@ -136,5 +136,6 @@ Problems with a server you run yourself are on [Install the server](Install-the-
 
 ## Get help
 
+- **Questions:** ask in the help forum on [Wells Workshop on Discord](https://discord.gg/gACNgfyB7k) and pick the Featherframe tag. Other owners can help too.
 - **Featherframe Cloud:** email [help@featherframe.app](mailto:help@featherframe.app). Say what the screen shows and the color of the light.
 - **Self-hosted, or a frame you built:** [open an issue](https://github.com/wr/featherframe/issues/new). Include the exact error message and your detection source.
