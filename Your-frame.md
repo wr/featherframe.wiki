@@ -53,7 +53,7 @@ If you built your frame, it has a light only if you [added one](Status-LED).
 | A small circle in the bottom corner | The frame hasn't been able to check in for 30 minutes. It keeps the last picture, and the circle goes once it's back. |
 | **Add this frame on the Featherframe webapp** | Self-hosted only: the frame is waiting to be added. See [Add a frame](Add-a-frame#self-hosted). |
 
-If you run your own server, choose **Server** → **Self-hosted** on the Wi-Fi page. Enter the server's address only if the frame doesn't find the server by itself.
+If you run your own server, tap **I have my own Featherframe server** on the Wi-Fi page. Enter the server's address only if the frame doesn't find the server by itself.
 
 ## When the picture changes
 

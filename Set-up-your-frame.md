@@ -16,10 +16,9 @@ A new frame's screen says **Welcome! Plug in to begin setup**. Connect the frame
 
 1. On your phone, open the Wi-Fi settings and join **Featherframe-Setup**.
 2. If it asks for a password, enter the one on the frame's screen. The **Connect to Wi-Fi** page opens.
-3. Tap your Wi-Fi network. If it isn't in the list, tap **Refresh**, or type its name under **Network**.
+3. Under **Network**, choose your Wi-Fi. If it isn't in the list, tap the refresh icon, or choose **Other…** and type its name.
 4. Enter your Wi-Fi password under **Password**.
-5. Under **Server**, keep **Featherframe Cloud**.
-6. Tap **Save**.
+5. Tap **Connect**.
 
 On Android, if your phone asks whether to stay connected to a network without internet, choose to stay connected.
 
@@ -38,7 +37,7 @@ When the frame is online, it shows a six-letter setup code beside a QR code, and
 - Scan the QR code with your phone's camera, and open the link.
 - Or go to [cloud.featherframe.app](https://cloud.featherframe.app), enter the code under **Set up a new frame**, and tap **Continue**.
 
-The code works for a day, and the frame says when it expires. If it expires, the frame shows a new one within a minute.
+Keep the frame plugged in while you set it up. The code works for a day, and the frame says when it renews. Within a minute of that time, it shows a new one.
 
 ## 4. Fill in the setup page
 

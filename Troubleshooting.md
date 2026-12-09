@@ -29,7 +29,7 @@ The frame is on Wi-Fi but can't reach Featherframe. It keeps trying by itself.
 
 ### The code expired
 
-A setup code works for a day, and the frame says when it expires. Within a minute, it shows a new one to scan.
+A setup code works for a day, and the frame says when it renews. Within a minute of that time, it shows a new one to scan.
 
 ### The picture doesn't change
 
@@ -107,11 +107,11 @@ In your Featherframe webapp, go to **Detection source**, and paste the URL of th
 2. On your phone, join **Featherframe-Setup**. If it asks for a password, enter the one on the frame's screen.
 3. Tap **Connect to Wi-Fi**.
 4. Tap **Show networks**.
-5. Tap the new network.
+5. Under **Network**, choose the new network.
 6. Enter its password under **Password**.
-7. Tap **Save**.
+7. Tap **Connect**.
 
-Leave **Server** as it is. The frame then shows its picture again.
+The frame then shows its picture again.
 
 To leave without a change, tap **Exit setup**. If you don't finish within 10 minutes, the frame goes back to its old network.
 

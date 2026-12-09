@@ -102,12 +102,12 @@ Settings, frames, and AI illustrations are kept in the `data` folder beside `doc
 
 ### Frames find the server by themselves
 
-The container uses host networking, so a frame set to **Self-hosted** finds the server with no address to type in. Host networking needs Linux, which most NASes run.
+The container uses host networking, so a frame set to use your own server finds it with no address to type in. Host networking needs Linux, which most NASes run.
 
 If you can't use host networking, for example on Docker Desktop:
 
 1. In `docker-compose.yml`, delete `network_mode: host`, and uncomment `ports` and `FEATHERFRAME_NO_MDNS`.
-2. On each frame, choose **Self-hosted** under **Server**, and enter `http://<your-server>:8181`. See [Connect to your own server](Flash-the-frame#connect-to-your-own-server).
+2. On each frame's Wi-Fi page, tap **I have my own Featherframe server**, and enter `http://<your-server>:8181`. See [Connect to your own server](Flash-the-frame#connect-to-your-own-server).
 
 ### Update the container
 

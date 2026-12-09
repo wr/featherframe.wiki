@@ -29,9 +29,9 @@ Firmware from the installer starts on Featherframe Cloud, and then shows a six-l
 1. Hold the [three-dot button](Your-frame#buttons) (**KEY3** on the board) for 3 seconds. The frame opens **Featherframe-Setup**.
 2. On your phone, join **Featherframe-Setup**.
 3. Tap **Connect to Wi-Fi**. Leave **Network** and **Password** blank to keep the frame's Wi-Fi.
-4. Under **Server**, choose **Self-hosted**.
+4. Tap **I have my own Featherframe server**.
 5. Enter your server's address with `http://` and the port, for example `http://birdnet.local:8181`. Or leave it blank, and the frame finds the server on your network.
-6. Tap **Save**.
+6. Tap **Connect**.
 
 When the page says **Connected.**, add the frame in your Featherframe webapp. See [Add a frame](Add-a-frame#self-hosted).
 
