@@ -2,14 +2,16 @@ What your frame's buttons do, what its light and screen are telling you, and whe
 
 ## Buttons
 
-Counting from the USB-C port, the buttons are:
+The case marks each button with dots. Counting from the USB-C port, the buttons are:
 
 | Button | What it does |
 |---|---|
-| **KEY1** | Check for a new picture now. |
-| **KEY2** | Show today's collage for 5 minutes. |
-| **KEY3** | Show the frame's status for 5 minutes.<br>**Hold 3 seconds:** change Wi-Fi. See [Change Wi-Fi](Troubleshooting#change-wi-fi).<br>**Hold while plugging in:** forget Wi-Fi. |
-| **RESET** | Restart the frame. |
+| **One dot** | Check for a new picture now. |
+| **Two dots** | Show today's collage for 5 minutes. |
+| **Three dots** | Show the frame's status for 5 minutes.<br>**Hold 3 seconds:** change Wi-Fi. See [Change Wi-Fi](Troubleshooting#change-wi-fi).<br>**Hold while plugging in:** forget Wi-Fi. |
+| **Four dots** | Restart the frame. |
+
+If you built your frame without the case, the board marks the same buttons **KEY1**, **KEY2**, **KEY3** and **RESET**.
 
 After a press, a label at the bottom of the picture says what happened. A gray frame also shows one while it works, such as **Loading image**. A label such as **Check failed** or **Collage failed** means the frame couldn't reach Featherframe: try again. **No collage yet** means today's collage hasn't been drawn.
 

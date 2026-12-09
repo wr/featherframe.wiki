@@ -103,7 +103,7 @@ In your Featherframe webapp, go to **Detection source**, and paste the URL of th
 
 ### Change Wi-Fi
 
-1. Hold **KEY3** for 3 seconds. The frame opens **Featherframe-Setup**, and the light breathes blue.
+1. Hold the [three-dot button](Your-frame#buttons) for 3 seconds. The frame opens **Featherframe-Setup**, and the light breathes blue.
 2. On your phone, join **Featherframe-Setup**.
 3. Tap **Connect to Wi-Fi**.
 4. Tap **Show networks**.
@@ -121,7 +121,7 @@ In your Featherframe webapp, click the frame in the **Frames** list, then click 
 
 ### Forget Wi-Fi
 
-Hold **KEY3** while you plug the frame in. It forgets its Wi-Fi and opens **Featherframe-Setup**. It stays in your account.
+Hold the [three-dot button](Your-frame#buttons) while you plug the frame in. It forgets its Wi-Fi and opens **Featherframe-Setup**. It stays in your account.
 
 ### Reset everything
 

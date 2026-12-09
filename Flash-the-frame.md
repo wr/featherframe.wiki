@@ -26,7 +26,7 @@ On a self-hosted server, the frame then shows a six-letter code. [Connect it to 
 
 Firmware from the installer starts on Featherframe Cloud, and then shows a six-letter code. To use your own server instead:
 
-1. Hold **KEY3** for 3 seconds. The frame opens **Featherframe-Setup**.
+1. Hold the [three-dot button](Your-frame#buttons) (**KEY3** on the board) for 3 seconds. The frame opens **Featherframe-Setup**.
 2. On your phone, join **Featherframe-Setup**.
 3. Tap **Connect to Wi-Fi**. Leave **Network** and **Password** blank to keep the frame's Wi-Fi.
 4. Under **Server**, choose **Self-hosted**.
@@ -42,7 +42,7 @@ When the page says **Connected.**, add the frame in your Featherframe webapp. Se
 
 ## Change Wi-Fi
 
-Hold **KEY3** for 3 seconds, and join **Featherframe-Setup** on your phone. See [Change Wi-Fi](Troubleshooting#change-wi-fi).
+Hold the [three-dot button](Your-frame#buttons) (**KEY3** on the board) for 3 seconds, and join **Featherframe-Setup** on your phone. See [Change Wi-Fi](Troubleshooting#change-wi-fi).
 
 ## Build it yourself
 
