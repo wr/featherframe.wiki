@@ -39,8 +39,8 @@ If you built your frame, it has a light only if you [added one](Status-LED).
 
 | On the screen | What it means |
 |---|---|
-| Three setup steps and **Featherframe-Setup** | Wi-Fi setup is open. See [Set up your frame](Set-up-your-frame#2-connect-it-to-wi-fi). On Featherframe Cloud, the third step says to scan the code. If yours asks for an IP address instead, skip it. |
-| **If no page opens, go to 192.168.4.1.** | Stay on **Featherframe-Setup**, and go to `http://192.168.4.1` in your phone's browser. |
+| **Welcome! Plug in to begin setup** | The frame is new. Connect it to power. See [Set up your frame](Set-up-your-frame). |
+| Three setup steps and **Featherframe-Setup** | Wi-Fi setup is open. See [Set up your frame](Set-up-your-frame#2-connect-it-to-wi-fi). |
 | **Connecting**, or **Connecting to Wi-Fi** and **Connecting to server** | The frame is joining Wi-Fi and reaching Featherframe. |
 | **Waiting for the first image** | The frame reached Featherframe, which hasn't drawn its first picture yet. |
 | A setup code and a QR code | The frame isn't set up yet, or it was removed from its account. See [Set up your frame](Set-up-your-frame#3-scan-the-code). |
@@ -53,7 +53,7 @@ If you built your frame, it has a light only if you [added one](Status-LED).
 | A small circle in the bottom corner | The frame hasn't been able to check in for 30 minutes. It keeps the last picture, and the circle goes once it's back. |
 | **Add this frame on the Featherframe webapp** | Self-hosted only: the frame is waiting to be added. See [Add a frame](Add-a-frame#self-hosted). |
 
-On a self-hosted server, the third setup step is the server's address. Enter it under **Server** → **Self-hosted** only if the frame doesn't find the server by itself.
+If you run your own server, choose **Server** → **Self-hosted** on the Wi-Fi page. Enter the server's address only if the frame doesn't find the server by itself.
 
 ## When the picture changes
 

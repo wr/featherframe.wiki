@@ -6,7 +6,7 @@ What to do when something isn't working. [Your frame](Your-frame) explains each 
 
 - Check that the USB-C cable is in and the outlet has power. With no power, the light is off.
 - E-paper keeps its last picture with the power off, so an old picture doesn't mean the frame is on.
-- A color frame takes about 15 seconds to show its first screen.
+- A color frame takes about 30 seconds to show its first screen.
 
 ### The Wi-Fi setup page doesn't open
 
@@ -104,7 +104,7 @@ In your Featherframe webapp, go to **Detection source**, and paste the URL of th
 ### Change Wi-Fi
 
 1. Hold the [three-dot button](Your-frame#buttons) for 3 seconds. The frame opens **Featherframe-Setup**, and the light breathes blue.
-2. On your phone, join **Featherframe-Setup**.
+2. On your phone, join **Featherframe-Setup**. If it asks for a password, enter the one on the frame's screen.
 3. Tap **Connect to Wi-Fi**.
 4. Tap **Show networks**.
 5. Tap the new network.

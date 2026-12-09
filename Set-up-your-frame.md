@@ -10,15 +10,16 @@ If the frame was a gift, you don't need anything from the person who gave it.
 
 ## 1. Plug it in
 
-Connect the frame to power. The screen shows three setup steps, and the light breathes blue.
+A new frame's screen says **Welcome! Plug in to begin setup**. Connect the frame to power. The light breathes blue, and the screen shows three setup steps. On a color frame, they take about 30 seconds to appear.
 
 ## 2. Connect it to Wi-Fi
 
-1. On your phone, open the Wi-Fi settings and join **Featherframe-Setup**. The **Connect to Wi-Fi** page opens.
-2. Tap your Wi-Fi network. If it isn't in the list, tap **Refresh**, or type its name under **Network**.
-3. Enter its password under **Password**.
-4. Under **Server**, keep **Featherframe Cloud**.
-5. Tap **Save**.
+1. On your phone, open the Wi-Fi settings and join **Featherframe-Setup**.
+2. If it asks for a password, enter the one on the frame's screen. The **Connect to Wi-Fi** page opens.
+3. Tap your Wi-Fi network. If it isn't in the list, tap **Refresh**, or type its name under **Network**.
+4. Enter your Wi-Fi password under **Password**.
+5. Under **Server**, keep **Featherframe Cloud**.
+6. Tap **Save**.
 
 On Android, if your phone asks whether to stay connected to a network without internet, choose to stay connected.
 
